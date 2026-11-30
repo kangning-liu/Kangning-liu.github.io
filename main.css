@@ -1191,10 +1191,17 @@ p {
     border-color: rgba(147, 51, 234, 0.35);
 }
 
-/* Publication figures are mostly light-background diagrams; keep their white
-   plate in dark mode but dim it so it doesn't glare. */
+/* Publication figures are mostly light-background diagrams. In dark mode, dim
+   the figure and its white plate together: tinting only the plate left opaque
+   white figures as a bright box inside a grey frame. Hover restores full
+   brightness for reading the diagram. */
 [data-theme="dark"] .publication-img {
-    background-color: #E8E6E1;
+    filter: brightness(0.8);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+[data-theme="dark"] .publication-img:hover {
+    filter: none;
 }
 
 [data-theme="dark"] .company-header img {
