@@ -45,12 +45,7 @@
     <!-- SimpleLightbox CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/simplelightbox/2.14.2/simple-lightbox.min.css" rel="stylesheet">
 
-    <!-- Scroll-reveal starts sections at opacity 0; without JS they must still show -->
-    <noscript>
-        <style>.fade-in-up { opacity: 1 !important; }</style>
-    </noscript>
-
-    <title>Kangning Liu - Research Scientist | Multimodal Reward Models &amp; RL for Image Generation</title>
+    <title>Kangning Liu | Multimodal Post-Training and Reward Modeling</title>
     <!-- Set the theme before first paint so dark mode never flashes light -->
     <script>(function () {
         try {
@@ -95,7 +90,7 @@
                 "name": "Tsinghua University"
             }
         ],
-        "knowsAbout": ["Multimodal Large Language Models", "Generative AI", "Vision Foundation Models", "Computer Vision", "Deep Learning", "Image Segmentation"],
+        "knowsAbout": ["Multimodal post-training", "Reward modeling", "Reinforcement learning", "LLM evaluation", "Agentic systems", "Multimodal reasoning", "Image generation", "Visual grounding"],
         "sameAs": [
             "https://scholar.google.com/citations?user=F3F2qAkAAAAJ&hl=en",
             "https://github.com/Kangningthu",
@@ -104,18 +99,18 @@
     }
     </script>
 
-    <meta name="description" content="Personal website of Kangning Liu, AI Research Scientist at Meta. PhD from NYU Center for Data Science. Research focus: MLLMs, Generative AI, Vision Foundation Models, and Robust Deep Learning.">
+    <meta name="description" content="Kangning Liu, AI Research Scientist at Meta. Research on multimodal post-training, reward modeling, reinforcement learning, and LLM evaluation.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <!-- Open Graph / Social Sharing -->
-    <meta property="og:title" content="Kangning Liu - Research Scientist | Multimodal Reward Models &amp; RL for Image Generation">
-    <meta property="og:description" content="AI Research Scientist at Meta. PhD from NYU. Research focus: Multimodal Large Language Models, Generative AI, Vision Foundation Models, and Robust Deep Learning.">
+    <meta property="og:title" content="Kangning Liu | Multimodal Post-Training and Reward Modeling">
+    <meta property="og:description" content="Kangning Liu, AI Research Scientist at Meta. Research on multimodal post-training, reward modeling, reinforcement learning, and LLM evaluation.">
     <meta property="og:image" content="https://kangning-liu.github.io/Kangning%20Liu_files/kangning.jpeg">
     <meta property="og:url" content="https://kangning-liu.github.io/">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Kangning Liu - Research Scientist | Multimodal Reward Models &amp; RL for Image Generation">
-    <meta name="twitter:description" content="AI Research Scientist at Meta. PhD from NYU. Research focus: Multimodal Large Language Models, Generative AI, Vision Foundation Models, and Robust Deep Learning.">
+    <meta name="twitter:title" content="Kangning Liu | Multimodal Post-Training and Reward Modeling">
+    <meta name="twitter:description" content="Kangning Liu, AI Research Scientist at Meta. Research on multimodal post-training, reward modeling, reinforcement learning, and LLM evaluation.">
     <meta name="twitter:image" content="https://kangning-liu.github.io/Kangning%20Liu_files/kangning.jpeg">
 </head>
 <body>
@@ -127,175 +122,157 @@
 <!-- End Google Tag Manager (noscript) -->
 
 <!-- Navigation -->
-<nav class="navbar navbar-expand-lg navbar-dark">
+<a class="skip-link" href="#about">Skip to content</a>
+<nav class="navbar navbar-expand-lg" aria-label="Main">
     <div class="container">
-        <a class="navbar-brand" href="#home">Kangning&nbsp;Liu</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
+        <a class="navbar-brand" href="#home" aria-label="Kangning Liu, home">KL<span aria-hidden="true">.</span></a>
+        <button id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+            <i class="fas fa-moon" id="theme-icon" aria-hidden="true"></i>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fas fa-bars" aria-hidden="true"></i>
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#experience">Research Experience</a></li>
-                <li class="nav-item"><a class="nav-link" href="#publications">Publications</a></li>
-                <li class="nav-item"><a class="nav-link" href="#teaching">Teaching</a></li>
-                <li class="nav-item"><a class="nav-link" href="#service">Service</a></li>
-                <li class="nav-item"><a class="nav-link" href="#photography">Miscellaneous</a></li>
-            </ul>
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <button id="theme-toggle" class="nav-link" style="background: none; border: none; cursor: pointer; padding: 15px !important;" aria-label="Toggle dark mode">
-                        <i class="fas fa-moon" id="theme-icon"></i>
-                    </button>
-                </li>
+                <li><a class="nav-link" href="#education">Education</a></li>
+                <li><a class="nav-link" href="#experience">Experience</a></li>
+                <li><a class="nav-link" href="#publications">Publications</a></li>
+                <li><a class="nav-link" href="#teaching">Teaching</a></li>
+                <li><a class="nav-link" href="#service">Service</a></li>
+                <li><a class="nav-link" href="#photography">Photography</a></li>
             </ul>
         </div>
     </div>
 </nav>
 
-
 <!-- Page Content -->
 <main class="container" id="home">
 
-    <section class="row align-items-start" id="about">
-        <div class="col-md-4 col-sm-12 profile-column">
-            <h1 class="profile-name">Kangning Liu <span class="profile-name-cn">刘康宁</span></h1>
-            <p class="profile-role">AI Research Scientist @ Meta</p>
-            <div class="profile-tags">
-                <span class="profile-tag">Multimodal LLM</span>
-                <span class="profile-tag">Generative AI</span>
-                <span class="profile-tag">Reward Modeling &amp; RL</span>
-            </div>
-            <img class="img-fluid profile-photo" src="./Kangning Liu_files/opt/kangning.webp" alt="Kangning Liu" fetchpriority="high" width="600" height="800">
-
-            <!-- Social Icons & CV -->
-            <div class="social-icons">
-                <a href="https://scholar.google.com/citations?user=F3F2qAkAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
-                <a href="https://github.com/Kangningthu" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/kangning-liu-14600282/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="mailto:kangning.liu@nyu.edu" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            </div>
+    <section id="about" aria-labelledby="name">
+        <header class="identity">
+            <h1 id="name">Kangning Liu <span lang="zh-Hans">刘康宁</span></h1>
+            <p class="appointment">AI Research Scientist at <a href="https://about.meta.com/">Meta</a></p>
+        </header>
+        <img class="portrait" src="./Kangning Liu_files/opt/kangning.webp"
+             alt="Kangning Liu" fetchpriority="high" width="600" height="800">
+        <div class="intro">
+            <p>At Meta, I work on <strong>multimodal post-training</strong>, with a focus on reward modeling and large-scale reinforcement learning.</p>
+            <p>My research interests span verifiable rewards, the reliability of learned judges, and how agents use feedback to refine their plans.</p>
+            <p>Previously at Adobe, I worked on vision and multimodal foundation models for image understanding, generation, and editing. One example was <a href="https://blog.adobe.com/en/publish/2025/12/10/edit-photoshop-chatgpt">selectionByPrompt</a> in <span class="keep-together">Adobe Photoshop</span> <span class="keep-together">for ChatGPT,</span> for which I served as <span class="keep-together">research lead.</span></p>
         </div>
-
-
-        <!-- Entries Column -->
-        <div class="col-md-8 col-sm-12 bio-column">
-
-            <!-- Introduction -->
-            <p class="bio-text">
-                I am Kangning Liu, an AI Research Scientist at <a href="https://about.meta.com/">Meta</a>.
-                I build large-scale image-generation and multimodal foundation models that bridge cutting-edge research with real-world industrial impact.
-            </p>
-            <p class="bio-text">
-                My work spans two closely connected threads: <strong>image-generation foundation models</strong>—reward modeling and reinforcement learning for generation quality, alignment, and controllability—and <strong>multimodal understanding</strong>, bringing reasoning and fine-grained visual comprehension into generative models for GenAI data creation and AI agent tool calling.
-                My research has been published at top-tier venues (<strong>NeurIPS, CVPR, ICCV, ICLR, ICML, SIGGRAPH</strong>). Previously at Adobe, my work was deployed in <strong>Adobe Photoshop</strong>, <strong>Lightroom</strong>, <strong>Express</strong>, and <strong>Firefly</strong>, reaching tens of millions of users.
-            </p>
-            <p class="bio-text">
-                I earned my Ph.D. at the <a href="https://cds.nyu.edu/">NYU Center for Data Science</a>, where I was advised by <a
-                    href="https://cims.nyu.edu/~cfgranda/">Prof. Carlos Fernandez-Granda</a> and <a
-                    href="https://cs.nyu.edu/~kgeras/">Prof. Krzysztof J. Geras</a>. Before that, I earned my <a
-                    href="https://inf.ethz.ch/studies/master/master-ds.html">M.Sc. in Data Science from ETH Zurich</a>
-                and my B.E. in Electrical Engineering from <a href="https://www.tsinghua.edu.cn/en/">Tsinghua
-                University</a>.
-            </p>
- 
-
-            <!-- News / Recent Updates Section -->
-            <div class="updates-card">
-                <h3>Recent Updates</h3>
-                <ul class="updates-list">
-                    <li><span class="update-date">Sep 2026</span><span class="update-text">New preprint <a href="#pub-judgeprofile">"JudgeProfile: Understanding and Steering Subjectivity in LLM Judges"</a> on arXiv.</span></li>
-                    <li><span class="update-date">Sep 2026</span><span class="update-text">Our paper "Inline Critic Steers Image Editing" was accepted to <strong>NeurIPS 2026</strong>!</span></li>
-                    <li><span class="update-date">Aug 2026</span><span class="update-text">New preprint <a href="#pub-scaling-muon">"Scaling Muon for Diffusion Transformers"</a> on arXiv, scaling Muon to 1.3B&ndash;15B DiTs.</span></li>
-                    <li><span class="update-date">May 2026</span><span class="update-text">Our paper "MAOAM" was accepted to <strong>SIGGRAPH 2026</strong>!</span></li>
-                    <li><span class="update-date">Apr 2026</span><span class="update-text">Joined <strong>Meta</strong> as an AI Research Scientist, working on multimodal LLMs and image-generation foundation models.</span></li>
-                    <li><span class="update-date">Apr 2026</span><span class="update-text">Our paper "LaViDa-R1" was accepted to <strong>ICML 2026</strong>!</span></li>
-                    <li><span class="update-date">Feb 2026</span><span class="update-text">Our papers "VGent" and "Sparse-LaViDa" were accepted to <strong>CVPR 2026</strong>!</span></li>
-                    <li><span class="update-date">Jan 2026</span><span class="update-text">Our paper "LaViDa-O" was accepted to <strong>ICLR 2026</strong>!</span></li>
-                    <li><span class="update-date">Dec 2025</span><span class="update-text">"selectionByPrompt" feature shipped in <strong>Adobe Photoshop</strong> integrating into ChatGPT; served as research lead.</span></li>
-                </ul>
-            </div>
-                <!-- Contact Info and Links -->
-            <p class="bio-text">
-                For more details, feel free to reach out via email at <b>kangning.liu[at]nyu.edu</b> (still active). You can also find me on <a
-                    href="https://scholar.google.com/citations?user=F3F2qAkAAAAJ&hl=en">Google Scholar <i
-                    class="fas fa-graduation-cap"></i></a> and <a
-                    href="https://www.linkedin.com/in/kangning-liu-14600282/">LinkedIn <i
-                    class="fab fa-linkedin"></i></a>.
-            </p>
-
-
-        </div>
+        <nav class="contacts" aria-label="Contact and profiles">
+            <a href="mailto:kangning.liu@nyu.edu"><i class="fa-regular fa-envelope" aria-hidden="true"></i>Email</a>
+            <a href="https://scholar.google.com/citations?user=F3F2qAkAAAAJ&amp;hl=en"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a>
+            <a href="https://github.com/Kangningthu"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+            <a href="https://www.linkedin.com/in/kangning-liu-14600282/"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+        </nav>
     </section>
 
+    <section class="education" aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        <ul class="degree-list" role="list">
+            <li>
+                <span class="degree">Ph.D. <span class="degree-dot">·</span> <a href="https://www.nyu.edu/">New York University</a></span>
+                <span class="department">Center for Data Science</span>
+            </li>
+            <li>
+                <span class="degree">M.Sc. <span class="degree-dot">·</span> <a href="https://ethz.ch/en.html">ETH Zurich</a></span>
+                <span class="department">Department of Computer Science</span>
+            </li>
+            <li>
+                <span class="degree">B.E. <span class="degree-dot">·</span> <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a></span>
+                <span class="department">Department of Electrical Engineering</span>
+            </li>
+        </ul>
+    </section>
 
-    <section class="col-md-12 fade-in-up">
+    <details class="updates-card">
+        <summary>Recent updates</summary>
+                <ul class="updates-list">
+                    <li><span class="update-date">Sep 2026</span><span class="update-text">New preprint <a href="#pub-judgeprofile">"JudgeProfile: Understanding and Steering Subjectivity in LLM Judges"</a> on arXiv.</span></li>
+                    <li><span class="update-date">Sep 2026</span><span class="update-text">Our paper <a href="#pub-inline-critic">Inline Critic Steers Image Editing</a> was accepted to <strong>NeurIPS 2026</strong>!</span></li>
+                    <li><span class="update-date">Aug 2026</span><span class="update-text">New preprint <a href="#pub-scaling-muon">"Scaling Muon for Diffusion Transformers"</a> on arXiv, scaling Muon to 1.3B&ndash;15B DiTs.</span></li>
+                    <li><span class="update-date">May 2026</span><span class="update-text">Our paper <a href="#pub-maoam">MAOAM</a> was accepted to <strong>SIGGRAPH 2026</strong>!</span></li>
+                    <li><span class="update-date">Apr 2026</span><span class="update-text">Joined <strong>Meta</strong> to work on multimodal post-training.</span></li>
+                    <li><span class="update-date">Apr 2026</span><span class="update-text">Our paper <a href="#pub-lavida-r1">LaViDa-R1</a> was accepted to <strong>ICML 2026</strong>!</span></li>
+                    <li><span class="update-date">Feb 2026</span><span class="update-text">Our papers <a href="#pub-vgent">VGent</a> and <a href="#pub-sparse-lavida">Sparse-LaViDa</a> were accepted to <strong>CVPR 2026</strong>!</span></li>
+                    <li><span class="update-date">Jan 2026</span><span class="update-text">Our paper <a href="#pub-lavida-o">LaViDa-O</a> was accepted to <strong>ICLR 2026</strong>!</span></li>
+                    <li><span class="update-date">Dec 2025</span><span class="update-text">The selectionByPrompt feature shipped with <a href="https://blog.adobe.com/en/publish/2025/12/10/edit-photoshop-chatgpt">Adobe Photoshop in ChatGPT</a>. I was the research lead for this feature.</span></li>
+                </ul>
+    </details>
+
+    <section class="col-md-12 experience" aria-labelledby="experience">
         <h2 id="experience">Research Experience</h2>
 
         <ul class="vert">
             <li>
-                <div class="company-header">
+                <div class="role-info">
+                    <div class="company-header">
                     <img src="./Kangning Liu_files/opt/Meta.webp" width="128" height="128" alt="Meta Logo" loading="lazy">
                     <p class="company-title">
                         <strong>Meta</strong>
                     </p>
                 </div>
-                <p class="location-time">Menlo Park, California, USA (April 2026 - present)</p>
-                <p class="position-advisors">Senior Research Scientist</p>
-
-                <ul class="project-list alt justified-text">
-                    <li><strong>Multimodal LLMs &amp; Reward Modeling:</strong> Building multimodal LLM-based reward models that judge both image generation and image understanding &mdash; the signal used to align, steer, and evaluate large-scale generative systems, together with the data creation behind it.</li>
-                    <li><strong>Generative AI &amp; Reinforcement Learning:</strong> Reinforcement learning for image-generation foundation models, training against those reward signals to improve generation quality, alignment, and controllability at scale.</li>
+                    <p class="position-advisors">Senior Research Scientist</p>
+                    <p class="location-time">Menlo Park, California, USA <span>(April 2026 - present)</span></p>
+                </div>
+                <div class="role-work">
+                    <ul class="project-list alt justified-text meta-projects">
+                    <li><strong class="project-topic">Reward modeling &amp; RL</strong> Develop and evaluate multimodal reward models for visual quality, instruction alignment, and controllability. Work on large-scale reinforcement learning for multimodal generation.</li>
+                    <li><strong class="project-topic">Data flywheel</strong> Use evaluation results to identify gaps in model performance and guide the selection and synthesis of training data.</li>
+                    <li><strong class="project-topic">Judge reliability</strong> Study when learned judges disagree and how to align their rankings with different evaluation criteria, as in <a href="#pub-judgeprofile">JudgeProfile</a>.</li>
                 </ul>
-                <p><span class="related-pubs-label">Related publications:</span> <a href="#pub-judgeprofile" class="pub-link"><i class="fas fa-file-alt"></i> JudgeProfile [Preprint]</a> <a href="#pub-scaling-muon" class="pub-link"><i class="fas fa-file-alt"></i> Scaling Muon [Preprint]</a></p>
+                <p class="reference-set"><span class="related-pubs-label">Related publications:</span> <a href="#pub-judgeprofile" class="pub-link">JudgeProfile <span class="ref-venue">[Preprint]</span></a> <a href="#pub-scaling-muon" class="pub-link">Scaling Muon <span class="ref-venue">[Preprint]</span></a></p>
+                </div>
             </li>
             <li>
-                <div class="company-header">
+                <div class="role-info">
+                    <div class="company-header">
                     <img src="./Kangning Liu_files/opt/Adobe.webp" width="240" height="135" alt="Adobe Logo" loading="lazy">
                     <p class="company-title">
                         <strong>Adobe</strong>
                     </p>
                 </div>
-                <p class="location-time">San Jose, California, USA (April 2024 - April 2026)</p>
-                <p class="position-advisors">Research Scientist II</p>
+                    <p class="position-advisors">Research Scientist II</p>
+                    <p class="location-time">San Jose, California, USA <span>(April 2024 - April 2026)</span></p>
+                </div>
+                <div class="role-work">
+                    <ul class="project-list alt justified-text">
 
-                <ul class="project-list alt justified-text">
-    
-                    <li><strong>Multimodal Grounding &amp; Reasoning:</strong> Enhance the grounding ability of multimodal large language models by integrating advanced reasoning capabilities and fine-grained understanding. These models enable a wide spectrum of applications, ranging from generative AI data creation and reward modeling for GenAI training to AI agent tool calling. For example, our "selectionByPrompt" feature <a href="https://blog.adobe.com/en/publish/2025/12/10/edit-photoshop-chatgpt">[Adobe Blog]</a> enables users to select content in an image using natural language with <strong>Adobe Photoshop</strong> in <a href="https://chatgpt.com/">ChatGPT</a>, and has since been integrated into <a href="https://blog.adobe.com/en/publish/2026/03/10/image-editing-just-got-smarter-with-ai-photoshop-firefly">AI Assistant in Photoshop</a> for smarter image editing.
-                        <br><span class="related-pubs-label">Related publications:</span> <a href="#pub-vgent" class="pub-link"><i class="fas fa-file-alt"></i> VGent [CVPR 2026]</a> <a href="#pub-maoam" class="pub-link"><i class="fas fa-file-alt"></i> MAOAM [SIGGRAPH 2026]</a> <a href="#pub-ras" class="pub-link"><i class="fas fa-file-alt"></i> RAS [ICCV 2025]</a></li>
-                    <li><strong>Unified Understanding &amp; Generation:</strong> Working on unified frameworks that bring powerful visual comprehension—reasoning, grounding, and fine-grained perception—into generative models, enabling a single architecture to both understand and create visual content.
-                        <br><span class="related-pubs-label">Related publications:</span> <a href="#pub-lavida-o" class="pub-link"><i class="fas fa-file-alt"></i> LaViDa-O [ICLR 2026]</a>  <a href="#pub-sparse-lavida" class="pub-link"><i class="fas fa-file-alt"></i> Sparse-LaViDa [CVPR 2026]</a> <a href="#pub-lavida-r1" class="pub-link"><i class="fas fa-file-alt"></i> LaViDa-R1 [ICML 2026]</a> </li>
-                    <li><strong>Generative Modeling &amp; Image Editing:</strong> Improving generative quality from two angles: geometry-aware training objectives for scalable discrete image generators (SNCE), and a trainable inline critic that steers frozen image-editing models by correcting hidden states mid forward-pass (Inline Critic).
-                        <br><span class="related-pubs-label">Related publications:</span> <a href="#pub-inline-critic" class="pub-link"><i class="fas fa-file-alt"></i> Inline Critic [NeurIPS 2026]</a> <a href="#pub-snce" class="pub-link"><i class="fas fa-file-alt"></i> SNCE [Preprint]</a></li>
-                    <li><strong>Vision Foundation Model:</strong> Developed cutting-edge segmentation foundation models to enhance Adobe products. 
-                        Contributions include core features deployed in Adobe Photoshop's newest selection tools<a href="https://www.youtube.com/watch?v=ZJdmZ10I4H4"> [Media Review]</a>, remove background in Adobe Firefly <a href="https://helpx.adobe.com/firefly/web/edit-images/transform-images-using-generative-fill/replace-background.html">[Feature Summary]</a>, and segmentation enhancements in Adobe Lightroom <a href="https://helpx.adobe.com/lightroom-classic/help/whats-new/2025-3.html">[Feature Summary]</a> , Adobe Express.
-                        <br><span class="related-pubs-label">Related publications:</span> <a href="#pub-sum" class="pub-link"><i class="fas fa-file-alt"></i> SUM [NeurIPS 2024]</a> <a href="#pub-sve" class="pub-link"><i class="fas fa-file-alt"></i> SVE [BMVC 2025]</a> <a href="#pub-consamme" class="pub-link"><i class="fas fa-file-alt"></i> conSAMmé [CVPRW 2025]</a></li>
+                    <li><strong class="project-topic">Visual grounding</strong> Led VGent, which separates visual reasoning from object localization. Served as research lead for selectionByPrompt, a natural-language selection tool introduced in <a href="https://blog.adobe.com/en/publish/2025/12/10/edit-photoshop-chatgpt">Adobe Photoshop</a> for <a href="https://chatgpt.com/">ChatGPT</a> and later added to <a href="https://blog.adobe.com/en/publish/2026/03/10/image-editing-just-got-smarter-with-ai-photoshop-firefly">AI Assistant in Photoshop</a>.
+                        <span class="reference-set"><span class="related-pubs-label">Related publications:</span> <a href="#pub-vgent" class="pub-link">VGent <span class="ref-venue">[CVPR 2026]</span></a> <a href="#pub-maoam" class="pub-link">MAOAM <span class="ref-venue">[SIGGRAPH 2026]</span></a> <a href="#pub-ras" class="pub-link">RAS <span class="ref-venue">[ICCV 2025]</span></a></span></li>
+                    <li><strong class="project-topic">Unified multimodal models</strong> Contributed to LaViDa-O, a multimodal diffusion model that plans object layouts, checks generated images against the prompt, and revises them when needed.
+                        <span class="reference-set"><span class="related-pubs-label">Related publications:</span> <a href="#pub-lavida-o" class="pub-link">LaViDa-O <span class="ref-venue">[ICLR 2026]</span></a>  <a href="#pub-sparse-lavida" class="pub-link">Sparse-LaViDa <span class="ref-venue">[CVPR 2026]</span></a> <a href="#pub-lavida-r1" class="pub-link">LaViDa-R1 <span class="ref-venue">[ICML 2026]</span></a> </span></li>
+                    <li><strong class="project-topic">Image generation &amp; editing</strong> Explored geometry-aware supervision for discrete image generation and a learned critic that steers a frozen image editor during a forward pass.
+                        <span class="reference-set"><span class="related-pubs-label">Related publications:</span> <a href="#pub-inline-critic" class="pub-link">Inline Critic <span class="ref-venue">[NeurIPS 2026]</span></a> <a href="#pub-snce" class="pub-link">SNCE <span class="ref-venue">[Preprint]</span></a></span></li>
+                    <li><strong class="project-topic">Vision foundation models</strong> Developed models that power image segmentation in <a href="https://www.youtube.com/watch?v=ZJdmZ10I4H4">Photoshop</a>, <a href="https://helpx.adobe.com/firefly/web/edit-images/transform-images-using-generative-fill/replace-background.html">Firefly</a>, <a href="https://helpx.adobe.com/lightroom-classic/help/whats-new/2025-3.html">Lightroom</a>, and Adobe Express.
+                        <span class="reference-set"><span class="related-pubs-label">Related publications:</span> <a href="#pub-sum" class="pub-link">SUM <span class="ref-venue">[NeurIPS 2024]</span></a> <a href="#pub-sve" class="pub-link">SVE <span class="ref-venue">[BMVC 2025]</span></a> <a href="#pub-consamme" class="pub-link">conSAMmé <span class="ref-venue">[CVPRW 2025]</span></a></span></li>
                 </ul>
+                </div>
             </li>
         </ul>
 
 
         <ul class="vert">
             <li>
-                <div class="company-header">
+                <div class="role-info">
+                    <div class="company-header">
                     <img src="./Kangning Liu_files/opt/Adobe.webp" width="240" height="135" alt="Adobe Logo" loading="lazy">
                     <p class="company-title">
                         <strong>Adobe</strong>
                     </p>
                 </div>
-                <p class="location-time">San Jose, California, USA (May 2023 - Nov 2023)</p>
-                <p class="position-advisors">Research Intern | Advisors: Dr. Brian Price, Dr. Jason Kuen, Dr. Yifei Fan,
-                    Dr. Zijun Wei, Luis Figueroa, Markus Woodson</p>
-                <ul class="project-list alt justified-text">
-                    <li><strong>Foundation Model Development & Scale:</strong> Worked on segmentation foundation model 
-                        research, processing <strong>millions of images</strong> via a model-in-the-loop data engine, potentially influencing the roadmap for features in Adobe products such as Photoshop and Lightroom.
-                    </li>
-                    <li><strong>SOTA Performance & Quality Assurance:</strong> Achieved SOTA segmentation accuracy across 
-                        20+ test sets (5-point IoU: <strong>0.869</strong>, surpassing SAM's 0.828). This work (SUM) was published 
-                        in <strong>NeurIPS 2024</strong> [<a href="https://kangning-liu.github.io/SUM_website/">Project Website</a>] and established scalable feedback loops for iterative model 
-                        refinement and product integration.
-                    </li>
+                    <p class="position-advisors">Research Intern <span class="advisors">| Advisors: Dr. Brian Price, Dr. Jason Kuen, Dr. Yifei Fan,
+                    Dr. Zijun Wei, Luis Figueroa, Markus Woodson</span></p>
+                    <p class="location-time">San Jose, California, USA <span>(May 2023 - Nov 2023)</span></p>
+                </div>
+                <div class="role-work">
+                    <ul class="project-list alt justified-text">
+                    <li><strong class="project-topic">Training data</strong> Processed <strong>millions of images</strong> through a model-in-the-loop pipeline to refine segmentation foundation models.</li>
+                    <li><strong class="project-topic">Interactive segmentation</strong> Achieved <strong>86.9% mean IoU</strong> with <a href="https://kangning-liu.github.io/SUM_website/">SUM</a> after five rounds of point prompts across 14 benchmarks, compared with 82.8% for SAM (<strong>NeurIPS 2024</strong>).</li>
                 </ul>
+                </div>
             </li>
         </ul>
 
@@ -303,27 +280,30 @@
         <!-- Google -->
         <ul class="vert">
             <li>
-                <div class="company-header">
+                <div class="role-info">
+                    <div class="company-header">
                     <img src="./Kangning Liu_files/opt/Google.webp" width="240" height="135" alt="Google Logo" loading="lazy">
                     <p class="company-title">
                         <strong>Google</strong>
                     </p>
                 </div>
-                <p class="location-time">Mountain View, California, USA (May 2022 - Sep 2022)</p>
-                <p class="position-advisors">Research Intern | Advisors: Dr. Xuhui Jia, Dr. Yu-Chuan Su, Dr. Ruijin
-                    Cang</p>
-                <ul class="project-list alt justified-text">
-                    <li><strong>One-shot Face Video Synthesis:</strong> Developed deep learning algorithms optimized for real-time one-shot face video synthesis, targeting efficient deployment on mobile devices.
-                    </li>
-                    <li><strong>Quality & Control:</strong> Innovated a method enhancing geometric correspondence (7% in AKD) and overall quality (15% in AED), while incorporating a plug-in interface for flexible emotion manipulation.
-                    </li>
+                    <p class="position-advisors">Research Intern <span class="advisors">| Advisors: Dr. Xuhui Jia, Dr. Yu-Chuan Su, Dr. Ruijin
+                    Cang</span></p>
+                    <p class="location-time">Mountain View, California, USA <span>(May 2022 - Sep 2022)</span></p>
+                </div>
+                <div class="role-work">
+                    <ul class="project-list alt justified-text">
+                    <li><strong class="project-topic">Face video synthesis</strong> Developed real-time algorithms for one-shot face video synthesis targeting mobile devices.</li>
+                    <li><strong class="project-topic">Expression control</strong> Improved average keypoint distance (AKD) by 7% and average emotion embedding distance (AED) by 15% over the baseline. Added a plug-in for controlling facial expressions.</li>
                 </ul>
+                </div>
             </li>
         </ul>
 
         <ul class="vert">
             <li>
-                <div class="company-header">
+                <div class="role-info">
+                    <div class="company-header lab">
                     <img src="./Kangning Liu_files/opt/NYU.webp" width="240" height="82" alt="CDS Logo" loading="lazy">
                     <p class="company-title">
                         <strong>Center for Data Science,
@@ -331,94 +311,81 @@
                     </p>
 
                 </div>
-                <p class="location-time">New York, USA (Sept 2019 - March 2024)</p>
-                <p class="position-advisors">Research Assistant | Advisors: Prof. Carlos Fernandez-Granda, Prof.
-                    Krzysztof J. Geras</p>
-                <ul class="project-list alt justified-text">
-                    <li><strong>Robust Deep Learning with Noisy Labels:</strong> Engineered robust algorithms tailored for
-                        segmentation tasks, showing resilience against annotation noise. This ensures the model's
-                        reliability, especially in real-world scenarios where annotation noise is prevalent. This work (ADELE) 
-                        was selected for <strong>CVPR 2022 Oral Presentation</strong> 
-                        [<a href="https://github.com/Kangningthu/ADELE">GitHub</a>].
-                    </li>
-                    <li><strong>Weakly Supervised Learning:</strong> Proposed an innovative framework for multiple instance 
-                        learning, which iteratively improves instance-level features by jointly estimating latent 
-                        instance-level pseudo labels, and show that it outperforms existing methods on three real-world 
-                        medical datasets. This work (ItS2CLR) was published in <strong>CVPR 2023</strong> 
-                        [<a href="https://github.com/Kangningthu/ItS2CLR">GitHub</a>].
-                    </li>
-                    <li><strong>Video Understanding:</strong> Investigated and designed novel deep learning models for video 
-                        action classification and segmentation, applied for the motion primitives prediction. This work (StrokeRehab) was published in 
-                        <strong>NeurIPS 2022</strong> [<a href="https://openreview.net/forum?id=jIIzJaMbfw">Paper Link</a>].
-                    </li>
+                    <p class="position-advisors">Research Assistant <span class="advisors">| Advisors: Prof. <a href="https://cims.nyu.edu/~cfgranda/">Carlos Fernandez-Granda</a>, Prof. <a href="https://cs.nyu.edu/~kgeras/">Krzysztof J. Geras</a></span></p>
+                    <p class="location-time">New York, USA <span>(Sept 2019 - March 2024)</span></p>
+                </div>
+                <div class="role-work">
+                    <ul class="project-list alt justified-text">
+                    <li><strong class="project-topic">Noisy labels</strong> Developed <a href="https://github.com/Kangningthu/ADELE">ADELE</a> to make semantic segmentation more robust to noisy annotations (<strong>CVPR 2022 Oral</strong>).</li>
+                    <li><strong class="project-topic">Multiple instance learning</strong> Proposed <a href="https://github.com/Kangningthu/ItS2CLR">ItS2CLR</a>, a multiple instance learning method that iteratively refines features and pseudo-labels. It outperformed prior methods on three medical datasets (<strong>CVPR 2023</strong>).</li>
+                    <li><strong class="project-topic">Action segmentation</strong> Designed models to classify and segment brief movements in <a href="https://openreview.net/forum?id=jIIzJaMbfw">StrokeRehab</a> videos (<strong>NeurIPS 2022</strong>).</li>
                     <!-- <li><strong>Inverse Problem for Time Series Data:</strong> Engineered deep learning solutions for
                         MRI parameter estimation.
                     </li> -->
                 </ul>
+                </div>
             </li>
         </ul>
 
         <!-- ETH Zurich -->
         <ul class="vert">
             <li>
-                <div class="company-header">
+                <div class="role-info">
+                    <div class="company-header lab">
                     <img src="./Kangning Liu_files/opt/cvl2.webp" width="240" height="98" alt="CVL Logo" loading="lazy">
                     <p class="company-title">
                         <strong>Computer Vision Laboratory, ETH Zurich</strong>
                     </p>
                 </div>
-                <p class="location-time">Zurich, Switzerland (Oct 2018 - Aug 2019)</p>
-                <p class="position-advisors">Research Assistant | Advisors: Prof. Luc Van Gool, Dr. Radu Timofte,
-                    Dr. Shuhang Gu</p>
-                <ul class="project-list alt justified-text">
-                    <li><strong>Domain Adaptation:</strong> Improved cross-domain semantic segmentation methods for
-                        urban scene images through GAN models, harnessing weak paired information.
-                    </li>
-                    <li><strong>Video and Image Synthesis:</strong> Achieved state-of-the-art performance in
-                        unsupervised multimodal video translation through bidirectional recurrent neural networks. 
-                    </li>
+                    <p class="position-advisors">Research Assistant <span class="advisors">| Advisors: Prof. Luc Van Gool, Dr. Radu Timofte,
+                    Dr. Shuhang Gu</span></p>
+                    <p class="location-time">Zurich, Switzerland <span>(Oct 2018 - Aug 2019)</span></p>
+                </div>
+                <div class="role-work">
+                    <ul class="project-list alt justified-text">
+                    <li><strong class="project-topic">Domain adaptation</strong> Improved cross-domain semantic segmentation of urban scenes using generative adversarial networks and weakly paired images.</li>
+                    <li><strong class="project-topic">Video translation</strong> Achieved state-of-the-art results in unsupervised multimodal video translation using bidirectional recurrent neural networks.</li>
                 </ul>
+                </div>
             </li>
         </ul>
     </section>
 
-    <!-- Links on the Sidebar -->
-
-    <section class="col-md-12 fade-in-up">
-        <!-- Old: <div class="col-md-8" style="height: 120vh;"> -->
-        <h2 id="publications">Publications</h2>
-
-        <p>See also <a href="https://scholar.google.com/citations?user=F3F2qAkAAAAJ&hl=en">Google Scholar</a>.</p>
-
-        <div class="filter-container" role="toolbar" aria-label="Filter publications by category">
+    <section class="col-md-12">
+        <div class="section-head">
+            <h2 id="publications">Publications</h2>
+            <a class="section-jump" href="https://scholar.google.com/citations?user=F3F2qAkAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="filter-container" role="group" aria-label="Filter publications by category">
             <button class="filter-btn active" data-filter="selected">Selected</button>
             <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="feedback">Feedback &amp; RL</button>
             <button class="filter-btn" data-filter="mllm">MLLM</button>
             <button class="filter-btn" data-filter="evaluation">LLM Evaluation</button>
             <button class="filter-btn" data-filter="genai">Generative AI</button>
-            <button class="filter-btn" data-filter="foundation">Vision Foundation Model</button>
+            <button class="filter-btn" data-filter="foundation">Vision Models</button>
             <button class="filter-btn" data-filter="imperfect">Robust Learning</button>
             <button class="filter-btn" data-filter="others">Others</button>
-            <div id="filter-count"></div>
+            <div id="filter-count" role="status" aria-live="polite"></div>
         </div>
 
         <ul class="vert pub-list">
-            <li class="publication-item" id="pub-judgeprofile" data-category="selected evaluation">
+            <li class="publication-item" id="pub-judgeprofile" data-category="selected feedback evaluation">
                 <div class="row">
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <!-- Original Figure 1: https://arxiv.org/html/2609.36705v1#S2.F1 (CC BY 4.0). -->
                         <img src="./Kangning Liu_files/opt/JudgeProfile.svg" width="820" height="181" alt="JudgeProfile separates LLM judgment into perception of response attributes and prioritization of those attributes"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">arXiv 2026 &middot; Preprint</span></p>
                         <h3 class="pub-title">JudgeProfile: Understanding and Steering Subjectivity in LLM Judges</h3>
-                        <p>
+                        <p class="byline">Qi Cao, <u><b>Kangning Liu</b></u>, Xuan Kan, Shunwen Tan, Yang Pei, Dake Chen, Yatai Ji, Zixuan Ye, Yuanpeng Tu, Daniel Li, Junbiao Tang, Pengtao Xie, Zihao He</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Across 21 LLM judges, reweighting 87 response attributes raised mean agreement with held-out reference labels from 66.48% to 71.97% without retraining the judges.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2609.36705" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Qi Cao, <u><b>Kangning Liu</b></u>, Xuan Kan, Shunwen Tan, Yang Pei, Dake Chen, Yatai Ji, Zixuan Ye, Yuanpeng Tu, Daniel Li, Junbiao Tang, Pengtao Xie, Zihao He</p>
-                        <p><span class="venue-badge">arXiv 2026 &middot; Preprint</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Separates what LLM judges perceive from what they prioritize, enabling preference steering through attribute reweighting without updating the language model.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             JudgeProfile studies why LLM judges disagree by separating attribute-level perception from the priorities used to choose an overall winner. SubjectiveSet contains 50,013 response pairs from 17 sources, evaluated by 21 judges on 87 attributes. Judges often perceive similar differences but assign them different importance. Learning attribute weights from reference labels raises mean held-out agreement from 66.48% to 71.97%, providing an interpretable way to adapt evaluation preferences while keeping the language model fixed.
@@ -429,20 +396,20 @@
             </li>
             <li class="publication-item" id="pub-scaling-muon" data-category="genai">
                 <div class="row">
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <!-- Original Figure 1(b): https://arxiv.org/html/2608.20818v3#S4.F1.sf2. -->
                         <img src="./Kangning Liu_files/opt/ScalingMuon.svg" width="1021" height="394" alt="FD-DINO comparisons of AdamW and Muon across diffusion transformer training progress and model scales"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">arXiv 2026 &middot; Preprint</span></p>
                         <h3 class="pub-title">Scaling Muon for Diffusion Transformers</h3>
-                        <p>
+                        <p class="byline">Chenghao Li, Xiao Han, Xinxin Huang, Wei Liu, Boyang Li, Bing Xiao, Heran Zhang, Juanma Perez Rua, Ke Xu, <u><b>Kangning Liu</b></u>, Linjun Kuang, Na Li, Tan Wang, Tian Xie, Wei Peng, Yang Pei, Yifan Xu, Yuanhao Zhai, Yuwei Lin, Zhe Wang, Zihao He, Daniel Li, Junbiao Tang, Ziyang Jiang, Dake Chen</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Studies Muon on 1.3B&ndash;15B diffusion transformers and introduces Periodic Row-wise Muon to retain its quality advantages with lower training overhead.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2608.20818" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Chenghao Li, Xiao Han, Xinxin Huang, Wei Liu, Boyang Li, Bing Xiao, Heran Zhang, Juanma Perez Rua, Ke Xu, <u><b>Kangning Liu</b></u>, Linjun Kuang, Na Li, Tan Wang, Tian Xie, Wei Peng, Yang Pei, Yifan Xu, Yuanhao Zhai, Yuwei Lin, Zhe Wang, Zihao He, Daniel Li, Junbiao Tang, Ziyang Jiang, Dake Chen</p>
-                        <p><span class="venue-badge">arXiv 2026 &middot; Preprint</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Studies Muon on 1.3B&ndash;15B diffusion transformers and introduces Periodic Row-wise Muon to retain its quality advantages with lower training overhead.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             Muon's benefits over AdamW persist across diffusion transformers from 1.3B to 15B parameters, but spectral updates and distributed momentum handling add overhead. Periodic Row-wise Muon alternates occasional full spectral updates with cheaper row-wise updates and a distributed implementation using sharded momentum. Compared with vanilla Muon, the reported experiments reduce optimizer time by 46.9&ndash;54.3% and end-to-end step time by 15.7&ndash;24.3%, while retaining or improving the best observed generation quality.
@@ -455,19 +422,19 @@
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/SNCE.webp" width="1100" height="555" alt="SNCE geometry-aware supervision for scalable discrete image generation"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">Preprint</span></p>
                         <h3 class="pub-title">SNCE: Geometry-Aware Supervision for Scalable Discrete Image Generation</h3>
-                        <p>
+                        <p class="byline">Shufan Li, Jiuxiang Gu, <u><b>Kangning Liu</b></u>, Zhe Lin, Aditya Grover, Jason Kuen</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> A geometry-aware soft supervision objective (SNCE) that significantly improves convergence and generation quality for large-codebook discrete image generators.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2603.15150" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Shufan Li, Jiuxiang Gu, <u><b>Kangning Liu</b></u>, Zhe Lin, Aditya Grover, Jason Kuen</p>
-                        <p><span class="venue-badge">Preprint</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> A geometry-aware soft supervision objective (SNCE) that significantly improves convergence and generation quality for large-codebook discrete image generators.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             Recent advancements in discrete image generation showed that scaling the VQ codebook size significantly improves reconstruction fidelity. However, training generative models with a large VQ codebook remains challenging, typically requiring larger model size and a longer training schedule. In this work, we propose Stochastic Neighbor Cross Entropy Minimization (SNCE), a novel training objective designed to address the optimization challenges of large-codebook discrete image generators. Instead of supervising the model with a hard one-hot target, SNCE constructs a soft categorical distribution over a set of neighboring tokens. The probability assigned to each token is proportional to the proximity between its code embedding and the ground-truth image embedding, encouraging the model to capture semantically meaningful geometric structure in the quantized embedding space. We conduct extensive experiments across class-conditional ImageNet-256 generation, large-scale text-to-image synthesis, and image editing tasks. Results show that SNCE significantly improves convergence speed and overall generation quality compared to standard cross-entropy objectives.
@@ -476,23 +443,23 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-inline-critic" data-category="selected genai">
+            <li class="publication-item" id="pub-inline-critic" data-category="selected feedback genai">
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/InlineCritic.webp" width="793" height="380" alt="Inline Critic three-stage training pipeline for image editing"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">NeurIPS 2026</span></p>
                         <h3 class="pub-title">Inline Critic Steers Image Editing</h3>
-                        <p>
+                        <p class="byline">Weitai Kang, Xiaohang Zhan, Yizhou Wang, Mang Tik Chiu, Jason Kuen, <u><b>Kangning Liu</b></u>, Yan Yan</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> A trainable inline critic token that steers frozen image-editing models by correcting hidden states mid forward-pass, leveraging the finding that error patterns are set in early layers.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2605.12724" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Weitai Kang, Xiaohang Zhan, Yizhou Wang, Mang Tik Chiu, Jason Kuen, <u><b>Kangning Liu</b></u>, Yan Yan</p>
-                        <p><span class="venue-badge">NeurIPS 2026</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> A trainable inline critic token that steers frozen image-editing models by correcting hidden states mid forward-pass, leveraging the finding that error patterns are set in early layers.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             Instruction-based image editing faces varying difficulty levels across different image regions. We observe that error patterns are already set in early layers even though generation capability emerges later, with a 0.83 rank correlation to final errors—suggesting early intervention is viable. Based on this finding, we propose Inline Critic, a trainable token that evaluates a frozen editing model's intermediate predictions and adjusts hidden states during the forward pass to improve results. Combined with a three-stage training recipe that stabilizes the procedure, Inline Critic achieves state-of-the-art performance across multiple benchmarks (GEdit-Bench: 7.89; RISEBench: +9.4 improvement; KRIS-Bench: 81.92, surpassing GPT-4o). This work demonstrates how intermediate model critique can steer generation quality in real-time, offering a more efficient refinement strategy than post-hoc approaches.
@@ -501,23 +468,23 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-lavida-r1" data-category="mllm genai">
+            <li class="publication-item" id="pub-lavida-r1" data-category="feedback mllm genai">
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/Lavida-R1.webp" width="1100" height="436" alt="LaViDa-R1 framework for unified multimodal reasoning with diffusion language models"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">ICML 2026</span></p>
                         <h3 class="pub-title">LaViDa-R1: Advancing Reasoning for Unified Multimodal Diffusion Language Models</h3>
-                        <p>
+                        <p class="byline">Shufan Li, Yuchen Zhu, Jiuxiang Gu, <u><b>Kangning Liu</b></u>, Zhe Lin, Yongxin Chen, Molei Tao, Aditya Grover, Jason Kuen</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> A unified reasoning diffusion language model combining supervised and reinforcement learning for multimodal understanding, generation, and editing.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2602.14147" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Shufan Li, Yuchen Zhu, Jiuxiang Gu, <u><b>Kangning Liu</b></u>, Zhe Lin, Yongxin Chen, Molei Tao, Aditya Grover, Jason Kuen</p>
-                        <p><span class="venue-badge">ICML 2026</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> A unified reasoning diffusion language model combining supervised and reinforcement learning for multimodal understanding, generation, and editing.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             Diffusion language models (dLLMs) recently emerged as a promising alternative to auto-regressive LLMs.
@@ -533,21 +500,21 @@
             </li>
             <li class="publication-item" id="pub-maoam" data-category="selected mllm foundation">
                 <div class="row">
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/MAOAM.webp" width="844" height="343" alt="MAOAM unified object and material selection from text and click prompts"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">SIGGRAPH 2026</span></p>
                         <h3 class="pub-title">MAOAM: Unified Object and Material Selection with Vision-Language Models</h3>
-                        <p>
+                        <p class="byline">Jaden Park, Valentin Deschaintre, Jason Kuen, <u><b>Kangning Liu</b></u>, Iliyan Georgiev, Krishna Kumar Singh, Yong Jae Lee, Michael Fischer.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> A single model that selects both objects and materials from text, clicks, or both &mdash; with emergent gains when the two prompt types are combined at inference.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2606.04880" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://jadenpark0.github.io/project_pages/maoam/" class="pub-link"><i class="fas fa-globe"></i> Project Website</a>
                             <a href="https://github.com/adobe-research/obj-and-mat-selection" class="pub-link"><i class="fab fa-github"></i> GitHub</a>
                         </p>
-                        <p>Jaden Park, Valentin Deschaintre, Jason Kuen, <u><b>Kangning Liu</b></u>, Iliyan Georgiev, Krishna Kumar Singh, Yong Jae Lee, Michael Fischer.</p>
-                        <p><span class="venue-badge">SIGGRAPH 2026</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> A single model that selects both objects and materials from text, clicks, or both &mdash; with emergent gains when the two prompt types are combined at inference.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             We present <strong>MAOAM</strong>, a unified selection model that handles both objects and materials under either text- or click-based interaction, pairing a vision-language model with a segmentation decoder to produce pixel-accurate masks from user prompts.
@@ -559,24 +526,24 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-vgent" data-category="selected mllm">
+            <li class="publication-item" id="pub-vgent" data-category="selected feedback mllm">
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/crop_vgent_method_v2.webp" width="1100" height="378" alt="VGent modular architecture for disentangling reasoning and prediction in visual grounding"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">CVPR 2026</span></p>
                         <h3 class="pub-title">VGent: Visual Grounding via Modular Design for Disentangling Reasoning and Prediction</h3>
-                        <p>
+                        <p class="byline">Weitai Kang, Jason Kuen, Mengwei Ren, Zijun Wei, Yan Yan, <u><b>Kangning Liu*</b></u>. (*project lead)</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> VGent separates visual reasoning from localization. On the full MaskGroups-HQ benchmark, VGent scored 71.47 F1, compared with 50.89 for RAS-13B.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/pdf/2512.11099" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://mp.weixin.qq.com/s/R_RVJPAqzgfvn65AJYlvnw" class="pub-link"><i class="fas fa-newspaper"></i> Media Coverage by 新智元</a>
                         </p>
-                        <p>Weitai Kang, Jason Kuen, Mengwei Ren, Zijun Wei, Yan Yan, <u><b>Kangning Liu*</b></u>. (*project lead)</p>
-                        <p><span class="venue-badge">CVPR 2026</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Modular architecture achieving +20% F1 in visual grounding by separating reasoning from prediction, enabling fast, accurate inference.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             Current visual grounding models either rely on auto-regressive MLLMs (slow with hallucination risks) or re-align LLMs with vision features (potentially undermining reasoning).
@@ -594,19 +561,19 @@
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/Sparse-LaVida.webp" width="1100" height="415" alt="Sparse-LaViDa framework for accelerating masked discrete diffusion model sampling"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">CVPR 2026</span> <span class="venue-badge highlight">Highlight</span></p>
                         <h3 class="pub-title">Sparse-LaViDa: Sparse Multimodal Discrete Diffusion Language Model</h3>
-                        <p>
+                        <p class="byline">Shufan Li, Jiuxiang Gu, <u><b>Kangning Liu</b></u>, Zhe Lin, Zijun Wei, Aditya Grover, Jason Kuen.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Accelerates inference of masked discrete diffusion models by dynamically truncating redundant masked tokens while preserving generation quality.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2512.14008" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Shufan Li, Jiuxiang Gu, <u><b>Kangning Liu</b></u>, Zhe Lin, Zijun Wei, Aditya Grover, Jason Kuen.</p>
-                        <p><span class="venue-badge">CVPR 2026</span> <span class="venue-badge highlight">Highlight</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Accelerates inference of masked discrete diffusion models by dynamically truncating redundant masked tokens while preserving generation quality.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p>
                             Masked Discrete Diffusion Models (MDMs) have achieved strong performance across a wide range of multimodal tasks, including image understanding, generation, and editing. However, their inference speed remains suboptimal due to the need to repeatedly process redundant masked tokens at every sampling step.
@@ -622,20 +589,20 @@
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/LaViDa-O.webp" width="1100" height="907" alt="LaViDa-O elastic masked diffusion model for unified multimodal understanding and generation"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">ICLR 2026</span></p>
                         <h3 class="pub-title">LaViDa-O: Elastic Large Masked Diffusion Models for Unified Multimodal Understanding and Generation</h3>
-                        <p>
+                        <p class="byline">Shufan Li, Jiuxiang Gu, <u><b>Kangning Liu</b></u>, Zhe Lin, Zijun Wei, Aditya Grover, Jason Kuen.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> LaViDa-O learns to understand and generate images. Planning object layouts before generation raised its GenEval position score from 0.65 to 0.84.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2509.19244" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://homepage.jackli.org/projects/lavida_o/index.html" class="pub-link"><i class="fas fa-globe"></i> Project Website</a>
                         </p>
-                        <p>Shufan Li, Jiuxiang Gu, <u><b>Kangning Liu</b></u>, Zhe Lin, Zijun Wei, Aditya Grover, Jason Kuen.</p>
-                        <p><span class="venue-badge">ICLR 2026</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> A single model unifying multimodal understanding and high-resolution (1024px) generation, outperforming both autoregressive and continuous diffusion approaches.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p>
                             We propose <strong>LaViDa-O</strong>, a unified Masked Diffusion Model (MDM) that unifies multimodal understanding and high-resolution generation (1024px) within a single framework.
@@ -647,23 +614,50 @@
                     </div>
                 </div>
             </li>
+            <li class="publication-item" id="pub-breast-cancer-prognostication" data-category="others">
+                <div class="row">
+                    <div class="custom-col-img">
+                        <figure class="study-figure">
+                            <a class="study-figure-link" href="https://www.nature.com/articles/s41467-026-73088-y/figures/8">
+                                <img src="./Kangning Liu_files/opt/natcomm-fig8.png" width="685" height="353" class="img-fluid publication-img" loading="lazy"
+                                     alt="Figure 8. Student and teacher networks learn from different crops of a digital pathology image.">
+                            </a>
+                            <figcaption>Fig. 8 · Witowski et al. (2026) · <a rel="license" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></figcaption>
+                        </figure>
+                    </div>
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">Nature Communications 2026</span></p>
+                        <h3 class="pub-title">Multi-modal AI for comprehensive breast cancer prognostication</h3>
+                        <p class="byline">Jan Witowski, Ken G. Zeng, Joseph Cappadona, …, <u><b>Kangning Liu</b></u>, …, Yann LeCun, Krzysztof J. Geras</p>
+                        <p class="pub-tldr">We combined pathology images with clinical data to estimate breast cancer recurrence risk and evaluated the model on five independent cohorts.</p>
+                        <p class="paper-links">
+                            <a href="https://doi.org/10.1038/s41467-026-73088-y" class="pub-link"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
+                            <a href="https://pubmed.ncbi.nlm.nih.gov/42161927/" class="pub-link"><i class="fas fa-book-open" aria-hidden="true"></i> PubMed</a>
+                        </p>
+                        <button class="abstract-toggle" aria-expanded="false" data-label="study details">Show study details</button>
+                        <div class="abstract-content">
+                            <p class="justified-text">The study covered 8,161 patients across 15 cohorts. We developed the model using data from 4,659 patients in 10 cohorts. In five held-out cohorts totaling 3,502 patients, the model achieved a concordance index of 0.71 (95% CI 0.68–0.75) for disease-free interval.</p>
+                        </div>
+                    </div>
+                </div>
+            </li>
             <li class="publication-item" id="pub-ras" data-category="selected mllm">
                 <div class="row">
                     <!-- Publication Details -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/RAS.webp" width="1100" height="482" alt="RAS framework for referring to segmentation mask groups with vision-language prompts"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">ICCV 2025</span></p>
                         <h3 class="pub-title">Refer to Any Segmentation Mask Group With Vision-Language Prompts</h3>
-                        <p>
+                        <p class="byline">Shengcao Cao, Zijun Wei, Jason Kuen, <u><b>Kangning Liu</b></u>, Lingzhi Zhang, Jiuxiang Gu, HyunJoon Jung, Liang-Yan Gui, Yu-Xiong Wang</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Enables referring to groups of segmentation masks via arbitrary text and visual prompts through a mask-centric multimodal model.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2506.05342" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://research.adobe.com/news/adobe-research-breakthroughs-at-iccv-2025/" class="pub-link"><i class="fas fa-video"></i> Featured Demo</a>
                         </p>
-                        <p>Shengcao Cao, Zijun Wei, Jason Kuen, <u><b>Kangning Liu</b></u>, Lingzhi Zhang, Jiuxiang Gu, HyunJoon Jung, Liang-Yan Gui, Yu-Xiong Wang</p>
-                        <p><span class="venue-badge">ICCV 2025</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Enables referring to groups of segmentation masks via arbitrary text and visual prompts through a mask-centric multimodal model.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p>
                             We introduce a novel task of omnimodal referring expression segmentation (ORES). In this task, a model produces a group of masks based on arbitrary prompts specified by text only or text plus reference visual entities.
@@ -677,19 +671,19 @@
             <li class="publication-item" id="pub-sve" data-category="foundation">
                 <div class="row">
                     <!-- Publication Details -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/SVE.webp" width="1100" height="562" alt="SVE sparse vision encoder framework for efficient high-resolution inference"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">BMVC 2025</span></p>
                         <h3 class="pub-title">Leveraging Sparsity for Efficient Inference of High-Resolution Vision Foundation Models.</h3>
-                        <p>
+                        <p class="byline">Xin Xu, Jason Kuen, Brian L. Price, <u><b>Kangning Liu</b></u>, Zijun Wei, Yu-Xiong Wang.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Up to 80% inference speedup for high-resolution vision encoders (DINOv2, CLIP, SAM2) by exploiting natural attention sparsity.</p>
+                        <p class="paper-links">
                             <a href="https://bmva-archive.org.uk/bmvc/2025/assets/papers/Paper_661/paper.pdf" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Xin Xu, Jason Kuen, Brian L. Price, <u><b>Kangning Liu</b></u>, Zijun Wei, Yu-Xiong Wang.</p>
-                        <p><span class="venue-badge">BMVC 2025</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Up to 80% inference speedup for high-resolution vision encoders (DINOv2, CLIP, SAM2) by exploiting natural attention sparsity.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             We introduce Sparse Vision Encoder (SVE), a post-training optimization framework that exploits naturally emerging sparsity in attention maps to accelerate inference of vision encoders. SVE selectively applies sparsity in key layers, performs sparsity distillation, and leverages cross-layer consistency to reuse sparsity structures. Experiments on DINOv2, CLIP, and SAM2 demonstrate up to 80% speedup for high-resolution encoding while preserving model performance.
@@ -702,19 +696,19 @@
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/conSAMme.webp" width="1100" height="767" alt="conSAMme contrastive learning framework for consistent SAM segmentations"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">CVPRW 2025</span></p>
                         <h3 class="pub-title">ConSAMmé: Achieving Consistent Segmentations with SAM</h3>
-                        <p>
+                        <p class="byline">Josh Myers-Dean, <u><b>Kangning Liu</b></u>, Brian Price, Yifei Fan, Danna Gurari.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Improves SAM’s segmentation consistency and mask ordering via contrastive learning with hierarchical semantics.</p>
+                        <p class="paper-links">
                             <a href="https://openaccess.thecvf.com/content/CVPR2025W/NTIRE/html/Myers-Dean_conSAMme_Achieving_Consistent_Segmentations_with_SAM_CVPRW_2025_paper.html" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Josh Myers-Dean, <u><b>Kangning Liu</b></u>, Brian Price, Yifei Fan, Danna Gurari. </p>
-                        <p><span class="venue-badge">CVPRW 2025</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Improves SAM’s segmentation consistency and mask ordering via contrastive learning with hierarchical semantics.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             Multi-output interactive segmentation methods generate multiple binary masks when given user guidance, such as clicks.
@@ -732,22 +726,22 @@
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/SUM_framework.webp" width="1100" height="744" alt="SUM uncertainty-aware fine-tuning framework for segmentation foundation models"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">NeurIPS 2024</span></p>
                         <h3 class="pub-title">Uncertainty-aware Fine-tuning of Segmentation Foundation Models</h3>
-                        <p>
+                        <p class="byline"><u><b>Kangning Liu</b></u>, Brian Price, Jason Kuen, Yifei Fan, Zijun Wei, Luis Figueroa,
+                            Krzysztof J. Geras, Carlos Fernandez-Granda.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> On 14 benchmarks, SUM improved mean IoU over SAM by 3–6 points across rounds of interactive segmentation with point prompts.</p>
+                        <p class="paper-links">
                             <a href="https://openreview.net/pdf?id=qNXRXUC90b" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://github.com/Kangningthu/SUM.git" class="pub-link"><i class="fab fa-github"></i> GitHub</a>
                             <a href="https://kangning-liu.github.io/SUM_website/" class="pub-link"><i class="fas fa-globe"></i> Project Website</a>
                         </p>
-                        <p><u><b>Kangning Liu</b></u>, Brian Price, Jason Kuen, Yifei Fan, Zijun Wei, Luis Figueroa,
-                            Krzysztof J. Geras, Carlos Fernandez-Granda. </p>
-                        <p><span class="venue-badge">NeurIPS 2024</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Enhances SAM accuracy by 3-6 IoU points across 22 benchmarks through uncertainty-aware training and pseudo-label refinement.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             The Segment Anything Model (SAM) is a large-scale foundation model that has revolutionized
@@ -755,10 +749,8 @@
                             accuracy of SAM on images with intricate structures is unsatisfactory in many cases. We
                             introduce the Segmentation with Uncertainty Model (SUM), which enhances the accuracy of
                             segmentation foundation models by incorporating an uncertainty-aware training loss and
-                            prompt sampling based on the estimated uncertainty of pseudo-labels. We evaluated the
-                            proposed SUM on a diverse test set consisting of 22 public benchmarks, where it achieves
-                            state-of-the-art results. Notably, our method consistently surpasses SAM by 3-6 points in
-                            mean IoU and 4-7 in mean boundary IoU across point-prompt interactive segmentation rounds.
+                            prompt sampling based on the estimated uncertainty of pseudo-labels. Across 14 public benchmarks, SUM improved mean IoU by 3–6 points and mean boundary IoU by 4–7 points over SAM in interactive segmentation with point prompts.
+                            A separate evaluation on eight additional datasets tested generalization to other image types.
                         </p>
                         </div>
                     </div>
@@ -769,19 +761,19 @@
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/approach_v3.webp" width="708" height="368" alt="Controllable one-shot face video synthesis approach with semantic aware prior"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">Preprint</span></p>
                         <h3 class="pub-title">Controllable One-Shot Face Video Synthesis With Semantic Aware Prior</h3>
-                        <p>
+                        <p class="byline"><u><b>Kangning Liu</b></u>, Yu-Chuan Su, Wei (Alex) Hong, Carlos Fernandez-Granda, Ruijin Cang, Xuhui Jia.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Single-image face video generation with 7% better geometric accuracy and 15% better expression preservation, plus controllable emotion editing.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2304.14471" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p><u><b>Kangning Liu</b></u>, Yu-Chuan Su, Wei (Alex) Hong, Carlos Fernandez-Granda, Ruijin Cang, Xuhui Jia.</p>
-                        <p><span class="venue-badge">Preprint</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Single-image face video generation with 7% better geometric accuracy and 15% better expression preservation, plus controllable emotion editing.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p>
                             We propose a method that leverages rich face prior information to generate face videos with
@@ -799,22 +791,22 @@
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/contrastive_learning_illustration.webp" width="1100" height="421" alt="ItS2CLR iterative self-paced supervised contrastive learning for multiple instance learning"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
 
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">CVPR 2023</span></p>
                         <h3 class="pub-title">Multiple Instance Learning via Iterative Self-Paced Supervised Contrastive Learning</h3>
-                        <p>
+                        <p class="byline"><u><b>Kangning Liu*</b></u>,Weicheng Zhu* <u>(*Equal contribution)</u>, Yiqiu Shen, Sheng
+                            Liu, Narges Razavian, Krzysztof J. Geras, Carlos Fernandez-Granda.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Iterative contrastive learning framework improving instance-level classification in weakly-supervised settings.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2210.09452" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://github.com/Kangningthu/ItS2CLR" class="pub-link"><i class="fab fa-github"></i> GitHub</a>
                         </p>
-                        <p><u><b>Kangning Liu*</b></u>,Weicheng Zhu* <u>(*Equal contribution)</u>, Yiqiu Shen, Sheng
-                            Liu, Narges Razavian, Krzysztof J. Geras, Carlos Fernandez-Granda. </p>
-                        <p><span class="venue-badge">CVPR 2023</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Iterative contrastive learning framework improving instance-level classification in weakly-supervised settings.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">In this paper, we introduce Iterative Self-Paced Supervised Contrastive Learning (Its2CLR), a
                             novel method for learning high-quality instance-level representations in Multiple Instance
@@ -830,21 +822,21 @@
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/ADELE.webp" width="1100" height="734" alt="ADELE adaptive early-learning correction for segmentation from noisy annotations"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">CVPR 2022</span> <span class="venue-badge oral">Oral (4.2%)</span></p>
                         <h3 class="pub-title">Adaptive early-learning correction for segmentation from noisy annotations</h3>
-                        <p>
+                        <p class="byline">Sheng Liu*, <u><b>Kangning Liu*</b></u><u> (*Equal contribution, order decided by coin
+                            flip.)</u>, Weicheng Zhu, Yiqiu Shen, Carlos Fernandez-Granda.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Noise-robust segmentation that adaptively corrects noisy annotations during training — selected for Oral presentation (top 4.2%).</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2110.03740" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://github.com/Kangningthu/ADELE" class="pub-link"><i class="fab fa-github"></i> GitHub</a>
                         </p>
-                        <p>Sheng Liu*, <u><b>Kangning Liu*</b></u><u> (*Equal contribution, order decided by coin
-                            flip.)</u>, Weicheng Zhu, Yiqiu Shen, Carlos Fernandez-Granda. </p>
-                        <p><span class="venue-badge">CVPR 2022</span> <span class="venue-badge oral">Oral (4.2%)</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Noise-robust segmentation that adaptively corrects noisy annotations during training — selected for Oral presentation (top 4.2%).</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">Deep learning in the presence of noisy annotations has been studied
                             extensively in classification, but much less in segmentation tasks. In this project, we
@@ -858,23 +850,23 @@
             <li class="publication-item" data-category="others">
                 <div class="row">
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/Strokerehab.webp" width="1100" height="378" alt="Publication Image for StrokeRehab"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                         <img src="./Kangning Liu_files/opt/StrokeRehab2.webp" width="1100" height="299" alt="Publication Image for StrokeRehab"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">NeurIPS 2022</span></p>
                         <h3 class="pub-title">StrokeRehab: A Benchmark Dataset for Sub-second Action Identification</h3>
-                        <p>
-                            <a href="https://openreview.net/pdf?id=jIIzJaMbfw" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
-                        </p>
-                        <p>Aakash Kaku*, <u><b>Kangning Liu*</b></u> <u>(*Equal contribution)</u>, Avinash Parnandi*,
+                        <p class="byline">Aakash Kaku*, <u><b>Kangning Liu*</b></u> <u>(*Equal contribution)</u>, Avinash Parnandi*,
                             Haresh Rengaraj Rajamohan, Anita Venkatesan, Audre Wirtanen, Natasha Pandit, Kannan
                             Venkataramanan, Heidi Schambra, Carlos Fernandez-Granda.</p>
-                        <p><span class="venue-badge">NeurIPS 2022</span></p>
                         <p class="pub-tldr"><strong>TL;DR:</strong> A large-scale benchmark and seq2seq model for identifying sub-second human actions in stroke rehabilitation.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <p class="paper-links">
+                            <a href="https://openreview.net/pdf?id=jIIzJaMbfw" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
+                        </p>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">We introduce a new benchmark dataset for the identification of subtle
                             and short-duration actions. We also propose a novel seq2seq approach, which outperforms the
@@ -887,21 +879,20 @@
             <li class="publication-item" data-category="others">
                 <div class="row">
                     <!-- Image Placeholder -->
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/Equal.webp" width="1100" height="344" alt="Publication Image for Neural Collapse"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
 
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">NeurIPS 2022</span></p>
                         <h3 class="pub-title">Are All Losses Created Equal: A Neural Collapse Perspective</h3>
-                        <p>
+                        <p class="byline">Jinxin Zhou, Chong You, Xiao Li, <u><b>Kangning Liu</b></u>, Sheng Liu, Qing Qu, Zhihui Zhu.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Proves that a broad family of loss functions converges to neural collapse solutions with equivalent test performance.</p>
+                        <p class="paper-links">
                             <a href="https://openreview.net/pdf?id=8rfYWE3nyXl" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Jinxin Zhou, Chong You, Xiao Li, <u><b>Kangning Liu</b></u>, Sheng Liu, Qing Qu, Zhihui Zhu.
-                        </p>
-                        <p><span class="venue-badge">NeurIPS 2022</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Proves that a broad family of loss functions converges to neural collapse solutions with equivalent test performance.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">A broad family of loss functions leads to neural collapse solutions
                             hence are equivalent on training set; moreover, they exhibit largely identical performance
@@ -914,20 +905,20 @@
             <!-- Start of the paper: Cramér-Rao bound-informed training of neural networks for quantitative MRI -->
             <li class="publication-item" data-category="others">
                 <div class="row">
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/MRF.webp" width="1100" height="734" alt="Publication Image for Cramér-Rao"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">MRM 2022</span></p>
                         <h3 class="pub-title">Cramér-Rao bound-informed training of neural networks for quantitative MRI</h3>
-                        <p>
+                        <p class="byline">Xiaoxia Zhang*, Quentin Duchemin*, <u><b>Kangning Liu*</b></u> <u>(*Equal contribution)</u>,
+                            Sebastian Flassbeck, Cem Gultekin, Carlos Fernandez-Granda, Jakob Asslander.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Theoretically-grounded Cram&eacute;r-Rao bound loss function for improved neural network MRI parameter estimation.</p>
+                        <p class="paper-links">
                             <a href="https://onlinelibrary.wiley.com/doi/abs/10.1002/mrm.29206" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Xiaoxia Zhang*, Quentin Duchemin*, <u><b>Kangning Liu*</b></u> <u>(*Equal contribution)</u>,
-                            Sebastian Flassbeck, Cem Gultekin, Carlos Fernandez-Granda, Jakob Asslander.</p>
-                        <p><span class="venue-badge">MRM 2021</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Theoretically-grounded Cram&eacute;r-Rao bound loss function for improved neural network MRI parameter estimation.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">To address the parameter estimation problem in heterogeneous parameter
                             spaces, we propose a theoretically well-founded loss function based on the Cramér-Rao bound
@@ -941,23 +932,23 @@
             <!-- Start of the paper: Weakly-supervised High-resolution Segmentation of Mammography Images -->
             <li class="publication-item" data-category="imperfect">
                 <div class="row">
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <!--<img src="./Kangning Liu_files/Inference_framework.png" alt="Publication Image for Weakly-supervised High-resolution Segmentation" class="img-fluid publication-img" style="width: 100%;" loading="lazy">-->
                         <img src="./Kangning Liu_files/opt/Visualization_example.webp" width="1100" height="482"
                              alt="Publication Image for Weakly-supervised High-resolution Segmentation"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">MIDL 2021</span></p>
                         <h3 class="pub-title">Weakly-supervised High-resolution Segmentation of Mammography Images for Breast Cancer Diagnosis</h3>
-                        <p>
+                        <p class="byline"><u><b>Kangning Liu</b></u>, Yiqiu Shen, Nan Wu, Jakub Piotr Chdowski, Carlos
+                            Fernandez-Granda, and Krzysztof J. Geras</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Weakly-supervised segmentation improving breast cancer lesion localization by up to 39.6% over prior methods.</p>
+                        <p class="paper-links">
                             <a href="https://arxiv.org/abs/2106.07049" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://github.com/nyukat/GLAM" class="pub-link"><i class="fab fa-github"></i> GitHub</a>
                         </p>
-                        <p><u><b>Kangning Liu</b></u>, Yiqiu Shen, Nan Wu, Jakub Piotr Chdowski, Carlos
-                            Fernandez-Granda, and Krzysztof J. Geras</p>
-                        <p><span class="venue-badge">MIDL 2021</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Weakly-supervised segmentation improving breast cancer lesion localization by up to 39.6% over prior methods.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             In this study, we unveil a new neural network model for weakly-supervised, high-resolution
@@ -976,23 +967,23 @@
             <!-- Start of the paper: Unsupervised Multimodal Video-to-Video Translation -->
             <li class="publication-item" data-category="genai">
                 <div class="row">
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/UVIT_HR_multimodal.webp" width="1100" height="319"
                              alt="Publication Image for Unsupervised Multimodal Video-to-Video Translation"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                         <!--<img src="./Kangning Liu_files/UVIT_overview.png" alt="Publication Image for Unsupervised Multimodal Video-to-Video Translation" class="img-fluid publication-img" style="width: 100%;" loading="lazy">-->
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">WACV 2021</span></p>
                         <h3 class="pub-title">Unsupervised Multimodal Video-to-Video Translation via Self-Supervised Learning</h3>
-                        <p>
+                        <p class="byline"><u><b>Kangning Liu*</b></u>, Shuhang Gu*<u>(*Equal contribution)</u>, Andrs Romero, and Radu
+                            Timofte</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Unsupervised video translation decoupling style and content for cross-modality conversion with temporal consistency.</p>
+                        <p class="paper-links">
                             <a href="https://openaccess.thecvf.com/content/WACV2021/papers/Liu_Unsupervised_Multimodal_Video-to-Video_Translation_via_Self-Supervised_Learning_WACV_2021_paper.pdf" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://uvit.netlify.app" class="pub-link"><i class="fas fa-globe"></i> Project Website</a>
                         </p>
-                        <p><u><b>Kangning Liu*</b></u>, Shuhang Gu*<u>(*Equal contribution)</u>, Andrs Romero, and Radu
-                            Timofte</p>
-                        <p><span class="venue-badge">WACV 2021</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Unsupervised video translation decoupling style and content for cross-modality conversion with temporal consistency.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             In this project, we introduce an unsupervised video-to-video translation model that
@@ -1012,21 +1003,21 @@
             <!-- Start of the paper: An interpretable classifier for high-resolution breast cancer screening images -->
             <li class="publication-item" data-category="imperfect">
                 <div class="row">
-                    <div class="custom-col-img" style="padding: 10px;">
+                    <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/gmic.webp" width="1100" height="661"
                              alt="Publication Image for An interpretable classifier for high-resolution breast cancer screening images"
                              class="img-fluid publication-img" style="width: 100%;" loading="lazy">
                     </div>
-                    <div class="custom-col-text" style="padding: 10px;">
+                    <div class="custom-col-text">
+                        <p class="paper-venue"><span class="venue-badge">MedIA 2021</span></p>
                         <h3 class="pub-title">An interpretable classifier for high-resolution breast cancer screening images</h3>
-                        <p>
+                        <p class="byline">Shen, Yiqiu, Nan Wu, Jason Phang, Jungkyu Park, <u><b>Kangning Liu</b></u>, Sudarshini Tyagi,
+                            Laura Heacock et al.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> Interpretable neural network for high-resolution breast cancer screening that identifies diagnostically relevant regions.</p>
+                        <p class="paper-links">
                             <a href="https://www.sciencedirect.com/science/article/pii/S1361841520302723" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                         </p>
-                        <p>Shen, Yiqiu, Nan Wu, Jason Phang, Jungkyu Park, <u><b>Kangning Liu</b></u>, Sudarshini Tyagi,
-                            Laura Heacock et al.</p>
-                        <p><span class="venue-badge">MedIA 2021</span></p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> Interpretable neural network for high-resolution breast cancer screening that identifies diagnostically relevant regions.</p>
-                        <button class="abstract-toggle">Show abstract</button>
+                        <button class="abstract-toggle" aria-expanded="false">Show abstract</button>
                         <div class="abstract-content">
                         <p class="justified-text">
                             Medical images differ from natural images in significantly higher resolutions and smaller
@@ -1046,7 +1037,7 @@
 
     </section>
 
-    <section class="col-md-12 fade-in-up">
+    <section class="col-md-12">
         <h2 id="teaching">Teaching</h2>
         <ul class="vert vert-plain">
             <li>
@@ -1072,7 +1063,7 @@
         </ul>
     </section>
 
-    <section class="col-md-12 fade-in-up">
+    <section class="col-md-12">
         <h2 id="service">Service</h2>
         <ul class="vert vert-plain">
             <li>
@@ -1107,8 +1098,8 @@
         </ul>
     </section>
 
-    <section class="col-md-12 fade-in-up">
-        <h2 id="photography">Miscellaneous</h2>
+    <section class="col-md-12">
+        <h2 id="photography">Photography</h2>
 
         <p class="section-lede">Capturing moments and exploring light with my Sony A7M4.</p>
 
@@ -1283,13 +1274,14 @@
 
 <!-- Footer -->
 <footer class="site-footer">
-    <nav class="footer-links">
+    <nav class="footer-links" aria-label="Footer">
         <a href="#home">Home</a>
+        <a href="#education">Education</a>
         <a href="#experience">Experience</a>
         <a href="#publications">Publications</a>
         <a href="#teaching">Teaching</a>
         <a href="#service">Service</a>
-        <a href="#photography">Miscellaneous</a>
+        <a href="#photography">Photography</a>
     </nav>
     <div class="footer-social">
         <a href="https://scholar.google.com/citations?user=F3F2qAkAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
@@ -1297,11 +1289,11 @@
         <a href="https://www.linkedin.com/in/kangning-liu-14600282/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
         <a href="mailto:kangning.liu@nyu.edu" aria-label="Email"><i class="fas fa-envelope"></i></a>
     </div>
-    <p>&copy; 2026 Kangning Liu. Last updated October 2026.</p>
+    <p>&copy; 2026 Kangning Liu.</p>
 </footer>
 
 <!-- Back to Top Button -->
-<button id="backToTop" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+<button id="backToTop" title="Go to top" aria-label="Go to top"><i class="fas fa-arrow-up"></i></button>
 
 <!-- Bootstrap 5 JS Bundle -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
@@ -1320,81 +1312,165 @@
             });
         }
 
-        // Publication Filter Logic with Counter
-        function updateFilterCount() {
-            var visibleCount = $('.publication-item:visible').length;
-            var totalCount = $('.publication-item').length;
-            $('#filter-count').text(`Showing ${visibleCount} of ${totalCount} papers`);
-        }
+        // Keep all papers and abstracts readable if scripting is unavailable.
+        const papers = Array.from(document.querySelectorAll('.publication-item'));
+        const filters = document.querySelectorAll('.filter-btn');
 
-        $('.filter-btn').click(function() {
-            var filterValue = $(this).attr('data-filter');
-            
-            // Update active button
-            $('.filter-btn').removeClass('active');
-            $(this).addClass('active');
-            syncAriaPressed($('.filter-btn'));
-            
-            // Filter items
-            if(filterValue === 'all') {
-                $('.publication-item').fadeIn('fast').promise().done(function() {
-                    updateFilterCount();
-                });
-            } else {
-                $('.publication-item').each(function() {
-                    var itemCategories = $(this).attr('data-category');
-                    if(itemCategories && itemCategories.includes(filterValue)) {
-                        $(this).fadeIn('fast');
-                    } else {
-                        $(this).fadeOut('fast');
-                    }
-                }).promise().done(function() {
-                    updateFilterCount();
-                });
+        function showPapers(category) {
+            let visible = 0;
+            for (const paper of papers) {
+                paper.hidden = category !== 'all' && !paper.dataset.category.split(/\s+/).includes(category);
+                if (!paper.hidden) visible++;
             }
+            for (const filter of filters) {
+                const active = filter.dataset.filter === category;
+                filter.classList.toggle('active', active);
+                filter.setAttribute('aria-pressed', String(active));
+            }
+            document.getElementById('filter-count').textContent =
+                'Showing ' + visible + ' of ' + papers.length + ' papers';
+        }
+        for (const filter of filters) {
+            filter.addEventListener('click', () => showPapers(filter.dataset.filter));
+        }
+        showPapers('selected');
+        document.querySelector('.pub-list').classList.add('filter-ready');
+
+        function prepareAnchor(hash) {
+            const target = document.getElementById(hash.slice(1));
+            if (target && target.classList.contains('publication-item') && target.hidden) showPapers('all');
+            return target;
+        }
+        function followDeepLink() {
+            if (location.hash.startsWith('#pub-')) {
+                const target = prepareAnchor(location.hash);
+                if (target) target.scrollIntoView({block: 'start', behavior: 'instant'});
+            }
+        }
+        window.addEventListener('hashchange', followDeepLink);
+        followDeepLink();
+        document.querySelectorAll('a[href^="#pub-"]').forEach(link => {
+            link.addEventListener('click', () => prepareAnchor(link.hash));
         });
 
-        // Start on "Selected": main.css hides the rest until this runs, so there is no flash
-        $('.publication-item').not('[data-category~="selected"]').hide();
-        $('.pub-list').addClass('filter-ready');
-        updateFilterCount();
+        // When the navigation collapses, anchor coordinates change with its height.
+        const navbar = document.getElementById('navbarNav');
+        navbar.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', event => {
+                if (!navbar.classList.contains('show') || !window.bootstrap) return;
+                event.preventDefault();
+                navbar.addEventListener('hidden.bs.collapse', () => {
+                    if (location.hash !== link.hash) location.hash = link.hash;
+                    else document.getElementById(link.hash.slice(1)).scrollIntoView();
+                }, {once: true});
+                bootstrap.Collapse.getOrCreateInstance(navbar, {toggle: false}).hide();
+            });
+        });
+        document.querySelectorAll('.abstract-toggle').forEach((button, i) => {
+            const abstract = button.nextElementSibling;
+            if (!abstract || !abstract.classList.contains('abstract-content')) return;
+            abstract.id = 'abstract-' + (i + 1);
+            abstract.hidden = true;
+            button.setAttribute('aria-controls', abstract.id);
+        });
 
-        // A direct link to a paper outside "Selected" switches to "All" so it is visible
-        if (/^#pub-/.test(location.hash) && $(location.hash).is(':hidden')) {
-            $('.filter-btn').removeClass('active');
-            $('.filter-btn[data-filter="all"]').addClass('active');
-            $('.publication-item').show();
-            updateFilterCount();
-            $(location.hash)[0].scrollIntoView();
+        // Indicate the section being read without changing the URL on scroll.
+        const navLocations = Array.from(navbar.querySelectorAll('a[href^="#"]'), link =>
+            ({link, heading: document.getElementById(link.hash.slice(1))}));
+        let navFrame = 0;
+        function updateCurrentSection() {
+            navFrame = 0;
+            const threshold = 112;
+            let current;
+            for (const item of navLocations) {
+                if (item.heading.getBoundingClientRect().top <= threshold) current = item;
+            }
+            if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+                current = navLocations[navLocations.length - 1];
+            }
+            for (const item of navLocations) {
+                if (item === current) {
+                    if (!item.link.hasAttribute('aria-current')) item.link.setAttribute('aria-current', 'location');
+                } else item.link.removeAttribute('aria-current');
+            }
         }
-        syncAriaPressed($('.filter-btn'));
+        function scheduleSectionUpdate() {
+            if (!navFrame) navFrame = requestAnimationFrame(updateCurrentSection);
+        }
+        window.addEventListener('scroll', scheduleSectionUpdate, {passive:true});
+        window.addEventListener('resize', scheduleSectionUpdate);
+        if ('ResizeObserver' in window) new ResizeObserver(scheduleSectionUpdate).observe(document.querySelector('main'));
+        updateCurrentSection();
 
-        // Handle in-page anchor clicks to publication items
-        // Reset filter to "All" so the target is visible, then scroll to it
-        $('a[href^="#pub-"]').on('click', function(e) {
-            e.preventDefault();
-            var targetId = $(this).attr('href');
-            var $target = $(targetId);
-            if ($target.length) {
-                // Reset filter to "All"
-                $('.filter-btn').removeClass('active');
-                $('.filter-btn[data-filter="all"]').addClass('active');
-                syncAriaPressed($('.filter-btn'));
-                $('.publication-item').show();
-                updateFilterCount();
-                // Scroll to the target publication, then briefly highlight it
-                $('html, body').animate({
-                    scrollTop: $target.offset().top - 100
-                }, 400, function() {
-                    $target.css('transition', 'box-shadow 0.3s ease');
-                    $target.css('box-shadow', '0 0 0 3px var(--accent)');
-                    setTimeout(function() {
-                        $target.css('box-shadow', '');
-                        setTimeout(function() { $target.css('transition', ''); }, 300);
-                    }, 1500);
+        // Give diagrams a separate, keyboard-accessible viewer. Publisher links stay intact.
+        if (window.HTMLDialogElement && HTMLDialogElement.prototype.showModal) {
+            const viewer = document.createElement('dialog');
+            viewer.className = 'figure-viewer';
+            viewer.setAttribute('aria-labelledby','figure-title');
+            viewer.innerHTML =
+                '<div class="figure-heading"><span id="figure-title"></span>'+
+                '<button type="button" class="scale-figure" aria-label="Zoom in"><i aria-hidden="true" class="fas fa-search-plus"></i></button>'+
+                '<button type="button" class="close-figure" aria-label="Close figure" autofocus><i aria-hidden="true" class="fas fa-times"></i></button></div>'+
+                '<div class="figure-scroll" tabindex="0" role="region" aria-label="Figure"></div>';
+            document.body.append(viewer);
+            const stage = viewer.querySelector('.figure-scroll');
+            const zoom = viewer.querySelector('.scale-figure');
+            const label = viewer.querySelector('#figure-title');
+            function setFigureScale(enlarged) {
+                const action = enlarged ? 'Zoom out' : 'Zoom in';
+                zoom.setAttribute('aria-label', action);
+                zoom.title = action;
+                zoom.firstElementChild.className = enlarged ? 'fas fa-search-minus' : 'fas fa-search-plus';
+                stage.classList.toggle('zoomed', enlarged);
+            }
+            function toggleFigureScale(event) {
+                const image = stage.querySelector('img');
+                const box = image.getBoundingClientRect();
+                const pointer = event.target === image;
+                const dx = pointer ? (event.clientX - box.x) / box.width : .5;
+                const dy = pointer ? (event.clientY - box.y) / box.height : .5;
+                setFigureScale(!stage.classList.contains('zoomed'));
+                stage.scrollLeft = dx * image.offsetWidth - stage.clientWidth / 2;
+                stage.scrollTop = dy * image.offsetHeight - stage.clientHeight / 2;
+            }
+            viewer.querySelector('.close-figure').addEventListener('click', () => viewer.close());
+            zoom.addEventListener('click', toggleFigureScale);
+            viewer.addEventListener('click', event => {
+                if (event.target === viewer) viewer.close();
+                else if (event.target.tagName === 'IMG') toggleFigureScale(event);
+            });
+            viewer.addEventListener('close', () => {
+                // The native close event can fire after a second diagram is opened.
+                if (viewer.open) return;
+                stage.replaceChildren();
+                label.textContent = '';
+            });
+            for (const image of document.querySelectorAll('.custom-col-img > img.publication-img')) {
+                const name = image.closest('.publication-item').querySelector('.pub-title').textContent.trim();
+                const open = document.createElement('button');
+                open.type = 'button';
+                open.className = 'open-figure';
+                open.title = 'Enlarge figure';
+                open.setAttribute('aria-haspopup', 'dialog');
+                open.setAttribute('aria-label', 'Enlarge figure — ' + (image.alt || name));
+                image.replaceWith(open);
+                open.append(image);
+                const icon = document.createElement('i');
+                icon.className = 'fas fa-expand-alt';
+                icon.setAttribute('aria-hidden', 'true');
+                open.append(icon);
+                open.addEventListener('click', () => {
+                    label.textContent = name;
+                    const full = new Image();
+                    full.alt = image.alt;
+                    full.src = image.currentSrc || image.src;
+                    stage.replaceChildren(full);
+                    setFigureScale(false);
+                    viewer.showModal();
+                    stage.scrollTop = stage.scrollLeft = 0;
                 });
             }
-        });
+        }
 
         // Photography Filter Logic
         $('.photo-filter-btn').click(function() {
@@ -1452,7 +1528,7 @@
                 // Advance by a viewport-width, less one card, so the edge
                 // photo carries over and the move stays legible.
                 var step = Math.max(row.clientWidth - CARD_STEP, CARD_STEP);
-                row.scrollBy({ left: direction * step, behavior: 'smooth' });
+                row.scrollBy({ left: direction * step, behavior: 'auto' });
             }
 
             prev.addEventListener('click', function() { page(-1); });
@@ -1497,36 +1573,17 @@
 
         btn.on('click', function(e) {
             e.preventDefault();
-            $('html, body').animate({scrollTop:0}, '300');
+            window.scrollTo({top: 0, behavior: 'auto'});
         });
 
         // Abstract Toggle Logic (event delegation)
         $(document).on('click', '.abstract-toggle', function() {
             var $content = $(this).next('.abstract-content');
             $content.toggleClass('expanded');
-            $(this).text($content.hasClass('expanded') ? 'Hide abstract' : 'Show abstract');
+            $(this).attr('aria-expanded', String($content.hasClass('expanded')));
+            $content.attr('hidden', !$content.hasClass('expanded'));
+            $(this).text(($content.hasClass('expanded') ? 'Hide ' : 'Show ') + (this.dataset.label || 'abstract'));
         });
-
-        // Scroll-triggered Fade-in Animations
-        if ('IntersectionObserver' in window) {
-            var fadeObserver = new IntersectionObserver(function(entries) {
-                entries.forEach(function(entry) {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('visible');
-                        fadeObserver.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.01 });
-
-            document.querySelectorAll('.fade-in-up').forEach(function(el) {
-                fadeObserver.observe(el);
-            });
-        } else {
-            // Fallback: show everything immediately
-            document.querySelectorAll('.fade-in-up').forEach(function(el) {
-                el.classList.add('visible');
-            });
-        }
 
         // Theme Toggle Logic
         const themeToggle = document.getElementById('theme-toggle');
@@ -1542,11 +1599,12 @@
             const newTheme = currentTheme === 'light' ? 'dark' : 'light';
             
             root.setAttribute('data-theme', newTheme);
-            localStorage.setItem('theme', newTheme);
+            try { localStorage.setItem('theme', newTheme); } catch (_) { /* Storage is optional. */ }
             updateIcon(newTheme);
         });
 
         function updateIcon(theme) {
+            themeToggle.setAttribute('aria-pressed', String(theme === 'dark'));
             if (theme === 'dark') {
                 themeIcon.classList.remove('fa-moon');
                 themeIcon.classList.add('fa-sun');
