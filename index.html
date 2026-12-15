@@ -1353,17 +1353,27 @@
             link.addEventListener('click', () => prepareAnchor(link.hash));
         });
 
-        // When the navigation collapses, anchor coordinates change with its height.
+        // A link can be tapped while Bootstrap is still opening the menu.
+        // Keep the last destination and scroll only after the header shrinks.
         const navbar = document.getElementById('navbarNav');
+        let pendingNavHash = '';
+        function closeMenuForNavigation() {
+            if (pendingNavHash) bootstrap.Collapse.getOrCreateInstance(navbar, {toggle: false}).hide();
+        }
+        navbar.addEventListener('shown.bs.collapse', closeMenuForNavigation);
+        navbar.addEventListener('hidden.bs.collapse', () => {
+            if (!pendingNavHash) return;
+            const hash = pendingNavHash;
+            pendingNavHash = '';
+            if (location.hash !== hash) location.hash = hash;
+            else document.getElementById(hash.slice(1)).scrollIntoView();
+        });
         navbar.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', event => {
-                if (!navbar.classList.contains('show') || !window.bootstrap) return;
+                if (!window.bootstrap || !navbar.matches('.show, .collapsing')) return;
                 event.preventDefault();
-                navbar.addEventListener('hidden.bs.collapse', () => {
-                    if (location.hash !== link.hash) location.hash = link.hash;
-                    else document.getElementById(link.hash.slice(1)).scrollIntoView();
-                }, {once: true});
-                bootstrap.Collapse.getOrCreateInstance(navbar, {toggle: false}).hide();
+                pendingNavHash = link.hash;
+                if (navbar.classList.contains('show')) closeMenuForNavigation();
             });
         });
         document.querySelectorAll('.abstract-toggle').forEach((button, i) => {
