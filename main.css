@@ -687,16 +687,24 @@ ul.vert { margin: 0; }
     text-wrap: balance;
 }
 .company-title strong { font-weight: inherit; }
-.company-header img { width: 42px; height: 29px; object-fit: contain; }
-.company-header img[alt="Meta Logo"] {
-    width: 48px;
+/* Keep the text aligned to Meta's original position. Adjacent names label the marks. */
+.company-header:not(.lab) {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    column-gap: 15px;
+}
+.company-header:not(.lab) img {
+    justify-self: center;
     height: 29px;
+    object-fit: contain;
+}
+.company-header:not(.lab) .mark-meta {
+    width: 48px;
     object-fit: cover;
-    margin-inline: -10px -5px;
     mix-blend-mode: multiply;
 }
-.company-header img[alt="Adobe Logo"] { width: 52px; margin-inline: -4px -1px; }
-.company-header img[alt="Google Logo"] { width: 56px; }
+.company-header .mark-adobe { width: 22px; }
+.company-header .mark-google { width: 24px; }
 .company-header.lab {
     flex-direction: column;
     align-items: flex-start;
@@ -704,12 +712,11 @@ ul.vert { margin: 0; }
 }
 .company-header.lab .company-title { font-size: 1.2rem; line-height: 1.24; }
 .company-header.lab img { width: 76px; height: auto; }
-[data-theme="dark"] .company-header img[alt="Meta Logo"] {
+[data-theme="dark"] .company-header .mark-meta {
     filter: invert(1) hue-rotate(180deg) brightness(1.2);
     mix-blend-mode: screen;
 }
 [data-theme="dark"] .company-header img[alt="CVL Logo"] { filter: grayscale(1) invert(1); }
-[data-theme="dark"] .company-header img[alt="Adobe Logo"] { filter: brightness(1.28); }
 .position-advisors {
     font-size: 1.01rem;
     font-weight: 600;
