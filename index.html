@@ -35,7 +35,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Load your custom CSS -->
-    <link rel="stylesheet" href="main.css?v=505f475a9be4">
+    <link rel="stylesheet" href="main.css?v=b8e3769dfdf4">
 
     <!-- Load the font from Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1388,8 +1388,11 @@
             if (location.hash !== hash) location.hash = hash;
             else document.getElementById(hash.slice(1)).scrollIntoView();
         });
-        navbar.querySelectorAll('a').forEach(link => {
+        document.querySelectorAll('#navbarNav a, .footer-links a').forEach(link => {
             link.addEventListener('click', event => {
+                if (event.defaultPrevented || event.button !== 0 ||
+                    event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                selectDestination(link.hash);
                 if (!window.bootstrap || !navbar.matches('.show, .collapsing')) return;
                 event.preventDefault();
                 pendingNavHash = link.hash;
@@ -1408,28 +1411,56 @@
         const navLocations = Array.from(navbar.querySelectorAll('a[href^="#"]'), link =>
             ({link, heading: document.getElementById(link.hash.slice(1))}));
         let navFrame = 0;
-        function updateCurrentSection() {
-            navFrame = 0;
-            const threshold = 112;
-            let current;
-            for (const item of navLocations) {
-                if (item.heading.getBoundingClientRect().top <= threshold) current = item;
-            }
-            if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
-                current = navLocations[navLocations.length - 1];
-            }
+        let selectedSection, selectedY, selectedHeight;
+        function markSection(current) {
             for (const item of navLocations) {
                 if (item === current) {
                     if (!item.link.hasAttribute('aria-current')) item.link.setAttribute('aria-current', 'location');
                 } else item.link.removeAttribute('aria-current');
             }
         }
+        function selectDestination(hash) {
+            selectedSection = navLocations.find(item => item.link.hash === hash);
+            selectedY = window.scrollY;
+            selectedHeight = document.documentElement.scrollHeight;
+            if (selectedSection) markSection(selectedSection);
+        }
+        function updateCurrentSection() {
+            navFrame = 0;
+            if (pendingNavHash || navbar.matches('.show, .collapsing')) return;
+            const height = document.documentElement.scrollHeight;
+            const atEnd = window.scrollY + window.innerHeight >= height - 2;
+            // Several headings can share the last scroll position. Respect the chosen one
+            // until the reader scrolls away, even if a lazy-loaded widget adds height.
+            if (selectedSection) {
+                const top = selectedSection.heading.getBoundingClientRect().top;
+                const offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop);
+                const stayed = selectedY === window.scrollY || selectedHeight !== height;
+                if ((atEnd || stayed) && top >= offset - 2 && top < window.innerHeight) {
+                    selectedY = window.scrollY;
+                    selectedHeight = height;
+                    return;
+                }
+                selectedSection = null;
+            }
+            const threshold = 112;
+            let current;
+            for (const item of navLocations) {
+                if (item.heading.getBoundingClientRect().top <= threshold) current = item;
+            }
+            markSection(atEnd ? navLocations[navLocations.length - 1] : current);
+        }
         function scheduleSectionUpdate() {
             if (!navFrame) navFrame = requestAnimationFrame(updateCurrentSection);
         }
         window.addEventListener('scroll', scheduleSectionUpdate, {passive:true});
         window.addEventListener('resize', scheduleSectionUpdate);
+        window.addEventListener('hashchange', () => {
+            selectDestination(location.hash);
+            scheduleSectionUpdate();
+        });
         if ('ResizeObserver' in window) new ResizeObserver(scheduleSectionUpdate).observe(document.querySelector('main'));
+        selectDestination(location.hash);
         updateCurrentSection();
 
         // Give diagrams a separate, keyboard-accessible viewer. Publisher links stay intact.

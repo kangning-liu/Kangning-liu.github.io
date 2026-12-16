@@ -1,6 +1,7 @@
-html {
-    /* Prevent in-page anchor targets from being hidden under the sticky navbar */
+:root {
+    /* Keep section links and history restoration immediate, below the sticky header. */
     scroll-padding-top: 84px;
+    scroll-behavior: auto;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -146,6 +147,7 @@ h1, h2, h3, h4, h5, h6 {
     text-decoration: none;
 }
 .navbar .nav-link[aria-current="location"] { color: var(--ink); }
+#navbarNav.collapsing { transition-duration: .14s; }
 @media (max-width: 991px) {
     .navbar .nav-link { width: fit-content; }
 }
@@ -843,6 +845,7 @@ ul.vert { margin: 0; }
     text-shadow: 0 0 .45px currentColor;
 }
 .filter-btn.active::after, .photo-filter-btn.active::after, .navbar .nav-link[aria-current]::after { opacity: 1; }
+.navbar .nav-link::after { transition: none; }
 .filter-btn:hover, .photo-filter-btn:hover, .abstract-toggle:hover { color: var(--eyebrow); }
 #filter-count {
     flex-basis: 100%;
@@ -1307,7 +1310,8 @@ button:focus-visible,
     color: var(--accent-secondary);
 }
 
-/* Publications open on the "Selected" filter; hide the rest before the filter script runs */
+/* Match the initial collapsed list so restoring a lower section doesn't move it. */
+html.js .pub-list:not(.filter-ready) .abstract-content,
 html.js .pub-list:not(.filter-ready) .publication-item:not([data-category~="selected"]) {
     display: none;
 }
