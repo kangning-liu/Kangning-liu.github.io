@@ -532,23 +532,6 @@ main a:not(.pub-link):hover { text-decoration-color: currentColor; }
 .section-head h2 { margin: 0; }
 .section-jump { font-size: .95rem; font-weight: 600; white-space: nowrap; }
 .section-jump span { margin-left: .2em; }
-.updates-card { margin: 0 0 12px; border-block: 1px solid var(--line); }
-.updates-card summary {
-    font-weight: 600;
-    padding-block: 13px;
-    color: var(--accent);
-    list-style-type: none;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-.updates-card summary::after { color: var(--eyebrow); content: "+"; font-size: 1.3em; line-height: 1; }
-.updates-card[open] summary::after { content: "−"; }
-.updates-card summary::-webkit-details-marker { display: none; }
-.updates-card[open] { padding-bottom: 15px; }
-.updates-card a:not(.pub-link) { border: none; }
-
 @media (min-width: 761px) and (max-width: 980px) {
     #about { padding-block: 34px; column-gap: 30px; }
     .portrait { align-self: start; margin-top: 8px; }
@@ -582,54 +565,97 @@ main a:not(.pub-link):hover { text-decoration-color: currentColor; }
     .identity h1 { font-size: 8vw; }
 }
 
-.updates-list {
-    margin-bottom: 0;
-    padding-left: 0;
-    list-style: none;
-}
-
-/* Dates in their own aligned column so the entries read as a timeline */
-.updates-list li {
+/* The current announcement stays in view, with the disclosure beside it. */
+.updates-card, .education {
     display: grid;
-    grid-template-columns: 78px 1fr;
-    gap: 14px;
+    grid-template-columns: minmax(10.5rem, 17%) minmax(0, 1fr);
     align-items: baseline;
-    margin-bottom: 12px;
-    font-size: 14.5px;
-}
-
-.updates-list li:last-child {
-    margin-bottom: 0;
-}
-
-.update-date {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: var(--accent-secondary-text);
-    white-space: nowrap;
-}
-
-@media (max-width: 480px) {
-    .updates-list li {
-        grid-template-columns: 1fr;
-        gap: 2px;
-    }
-}
-
-/* Separate each degree and university from the academic unit below. */
-.education {
-    display: grid;
-    grid-template-columns: minmax(132px, 17%) minmax(0, 1fr);
-    align-items: baseline;
+    border-bottom: 1px solid var(--line);
     padding-block: 21px 23px;
 }
-.education h2 {
+.updates-card h2, .education h2 {
     margin: 0;
     font-size: 1.45rem;
     line-height: 1.25;
 }
+.updates-card {
+    position: relative;
+    --updates-padding: 18px;
+    --disclosure-space: 9rem;
+    padding-block: var(--updates-padding);
+}
+.updates-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.updates-list li {
+    display: grid;
+    grid-template-columns: 4.35rem minmax(0, 1fr);
+    gap: 12px;
+    align-items: baseline;
+    line-height: 1.5;
+}
+.update-date {
+    color: var(--eyebrow);
+    font-size: .76rem;
+    font-weight: 600;
+    letter-spacing: .055em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+.latest-update {
+    padding-inline-end: var(--disclosure-space);
+    font-size: 1.06rem;
+}
+.latest-update a, .latest-update strong { font-weight: 600; }
+.updates-archive summary {
+    position: absolute;
+    inset-inline-end: 0;
+    top: calc(var(--updates-padding) + .9rem - 22px);
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    list-style: none;
+    cursor: pointer;
+    color: var(--accent);
+    font-size: .94rem;
+    font-weight: 600;
+}
+.updates-archive summary::-webkit-details-marker { display: none; }
+.updates-archive summary::after { content: "+"; color: var(--eyebrow); font-size: 1.24rem; line-height: 1; }
+.updates-archive[open] summary::after { content: "−"; }
+.updates-archive summary:hover { color: var(--link-hover); }
+.updates-archive summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.updates-archive .updates-list {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border-color);
+    color: var(--subtle);
+    font-size: .975rem;
+}
+.updates-archive li + li { margin-top: 11px; }
+@media (max-width: 975px) {
+    .updates-card, .education { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .updates-card h2 { padding-inline-end: var(--disclosure-space); }
+    .latest-update { padding-inline-end: 0; }
+}
+@media (max-width: 780px) {
+    .updates-card { --updates-padding: 16px; --disclosure-space: 8rem; }
+    .updates-card h2, .education h2 { font-size: 1.36rem; }
+    .updates-list li { grid-template-columns: 3.95rem minmax(0, 1fr); gap: 9px; }
+    .update-date { font-size: .72rem; }
+    .latest-update { font-size: 1rem; }
+    .updates-archive summary { top: 7px; font-size: .9rem; gap: .4rem; }
+}
+@media (max-width: 359px) {
+    .updates-card { --disclosure-space: 7.5rem; }
+    .updates-card h2 { font-size: 1.22rem; }
+    .updates-list li { grid-template-columns: minmax(0, 1fr); gap: 1px; }
+}
+
+/* Separate each degree and university from the academic unit below. */
 .degree-list {
     display: grid;
     grid-template-columns: .94fr 1fr 1.1fr;
@@ -651,12 +677,8 @@ main a:not(.pub-link):hover { text-decoration-color: currentColor; }
 .degree-list a { color: inherit; }
 .degree-dot { color: var(--eyebrow); font-weight: 700; }
 .degree-list a:is(:hover, :focus-visible) { color: var(--link-hover); }
-@media (max-width: 975px) {
-    .education { grid-template-columns: minmax(0, 1fr); gap: 10px; }
-}
 @media (max-width: 780px) {
-    .education { gap: 10px; padding-block: 17px; }
-    .education h2 { font-size: 1.36rem; }
+    .education { padding-block: 17px; }
     .degree-list { grid-template-columns: 1fr; gap: 10px; line-height: 1.4; }
     .degree-list .degree { font-size: 1rem; }
 }
