@@ -566,23 +566,20 @@ main a:not(.pub-link):hover { text-decoration-color: currentColor; }
 }
 
 /* The current announcement stays in view, with the disclosure beside it. */
-.updates-card, .education {
+.updates-card {
+    --updates-padding: 18px;
+    --disclosure-space: 9rem;
+    position: relative;
     display: grid;
     grid-template-columns: minmax(10.5rem, 17%) minmax(0, 1fr);
     align-items: baseline;
     border-bottom: 1px solid var(--line);
-    padding-block: 21px 23px;
+    padding-block: var(--updates-padding);
 }
-.updates-card h2, .education h2 {
+.updates-card h2 {
     margin: 0;
     font-size: 1.45rem;
     line-height: 1.25;
-}
-.updates-card {
-    position: relative;
-    --updates-padding: 18px;
-    --disclosure-space: 9rem;
-    padding-block: var(--updates-padding);
 }
 .updates-list {
     margin: 0;
@@ -637,13 +634,13 @@ main a:not(.pub-link):hover { text-decoration-color: currentColor; }
 }
 .updates-archive li + li { margin-top: 11px; }
 @media (max-width: 975px) {
-    .updates-card, .education { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+    .updates-card { grid-template-columns: minmax(0, 1fr); gap: 10px; }
     .updates-card h2 { padding-inline-end: var(--disclosure-space); }
     .latest-update { padding-inline-end: 0; }
 }
 @media (max-width: 780px) {
     .updates-card { --updates-padding: 16px; --disclosure-space: 8rem; }
-    .updates-card h2, .education h2 { font-size: 1.36rem; }
+    .updates-card h2 { font-size: 1.36rem; }
     .updates-list li { grid-template-columns: 3.95rem minmax(0, 1fr); gap: 9px; }
     .update-date { font-size: .72rem; }
     .latest-update { font-size: 1rem; }
@@ -678,7 +675,7 @@ main a:not(.pub-link):hover { text-decoration-color: currentColor; }
 .degree-dot { color: var(--eyebrow); font-weight: 700; }
 .degree-list a:is(:hover, :focus-visible) { color: var(--link-hover); }
 @media (max-width: 780px) {
-    .education { padding-block: 17px; }
+    .education h2 { margin-bottom: 16px; }
     .degree-list { grid-template-columns: 1fr; gap: 10px; line-height: 1.4; }
     .degree-list .degree { font-size: 1rem; }
 }
@@ -813,7 +810,7 @@ ul.vert { margin: 0; }
     .location-time { margin-top: 2px; font-size: .9rem; }
 }
 @media (max-width: 680px) {
-    #experience { margin-top: 30px; }
+    #education, #experience { margin-top: 30px; }
     .project-topic {
         display: block;
         padding: 0;
