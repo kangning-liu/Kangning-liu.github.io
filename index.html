@@ -159,7 +159,7 @@
                 <li><a class="nav-link" href="#publications">Publications</a></li>
                 <li><a class="nav-link" href="#teaching">Teaching</a></li>
                 <li><a class="nav-link" href="#service">Service</a></li>
-                <li><a class="nav-link" href="#photography">Photography</a></li>
+                <li><a class="nav-link" href="#photography">Miscellaneous</a></li>
             </ul>
         </div>
     </div>
@@ -176,7 +176,7 @@
         <img class="portrait" src="./Kangning Liu_files/opt/kangning.webp"
              alt="Kangning Liu" fetchpriority="high" width="600" height="800">
         <div class="intro">
-            <p>At Meta, I work on <strong>multimodal post-training</strong>, with a focus on reward modeling and large-scale reinforcement learning.</p>
+            <p>At Meta, I work on <strong>multimodal post-training</strong>, with a focus on reward modeling and large-scale reinforcement learning for image generation.</p>
             <p>My research interests span verifiable rewards, the reliability of learned judges, and how agents use feedback to refine their plans.</p>
             <p>Previously at Adobe, I worked on vision and multimodal foundation models for image understanding, generation, and editing. One example was <a href="https://blog.adobe.com/en/publish/2025/12/10/edit-photoshop-chatgpt">selectionByPrompt</a> in <span class="keep-together">Adobe Photoshop</span> <span class="keep-together">for ChatGPT,</span> for which I served as <span class="keep-together">research lead.</span></p>
         </div>
@@ -396,7 +396,7 @@
         </div>
 
         <ul class="vert pub-list">
-            <li class="publication-item" id="pub-judgeprofile" data-category="selected feedback evaluation">
+            <li class="publication-item" id="pub-judgeprofile" data-category="selected feedback evaluation" data-selected-order="1">
                 <div class="row">
                     <div class="custom-col-img">
                         <!-- Original Figure 1: https://arxiv.org/html/2609.36705v1#S2.F1 (CC BY 4.0). -->
@@ -470,7 +470,7 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-inline-critic" data-category="selected feedback genai">
+            <li class="publication-item" id="pub-inline-critic" data-category="selected feedback genai" data-selected-order="3">
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
@@ -496,7 +496,7 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-lavida-r1" data-category="feedback mllm genai">
+            <li class="publication-item" id="pub-lavida-r1" data-category="selected feedback mllm genai" data-selected-order="4">
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
@@ -526,7 +526,7 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-maoam" data-category="selected mllm foundation">
+            <li class="publication-item" id="pub-maoam" data-category="selected mllm foundation" data-selected-order="6">
                 <div class="row">
                     <div class="custom-col-img">
                         <img src="./Kangning Liu_files/opt/MAOAM.webp" width="844" height="343" alt="MAOAM unified object and material selection from text and click prompts"
@@ -554,7 +554,7 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-vgent" data-category="selected feedback mllm">
+            <li class="publication-item" id="pub-vgent" data-category="selected feedback mllm" data-selected-order="2">
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
@@ -566,7 +566,7 @@
                         <p class="paper-venue"><span class="venue-badge">CVPR 2026</span></p>
                         <h3 class="pub-title">VGent: Visual Grounding via Modular Design for Disentangling Reasoning and Prediction</h3>
                         <p class="byline">Weitai Kang, Jason Kuen, Mengwei Ren, Zijun Wei, Yan Yan, <u><b>Kangning Liu*</b></u>. (*project lead)</p>
-                        <p class="pub-tldr"><strong>TL;DR:</strong> VGent separates visual reasoning from localization. On the full MaskGroups-HQ benchmark, VGent scored 71.47 F1, compared with 50.89 for RAS-13B.</p>
+                        <p class="pub-tldr"><strong>TL;DR:</strong> VGent separates visual reasoning from object localization. We initialized its encoder with QuadThinker, trained using GRPO with verifiable rewards for object counts and locations. On the full MaskGroups-HQ benchmark, VGent scored 71.47 F1 versus 50.89 for RAS-13B.</p>
                         <p class="paper-links">
                             <a href="https://arxiv.org/pdf/2512.11099" class="pub-link"><i class="fas fa-file-pdf"></i> Paper</a>
                             <a href="https://mp.weixin.qq.com/s/R_RVJPAqzgfvn65AJYlvnw" class="pub-link"><i class="fas fa-newspaper"></i> Media Coverage by 新智元</a>
@@ -613,7 +613,7 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-lavida-o" data-category="selected mllm genai">
+            <li class="publication-item" id="pub-lavida-o" data-category="selected mllm genai" data-selected-order="5">
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
@@ -669,7 +669,7 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-ras" data-category="selected mllm">
+            <li class="publication-item" id="pub-ras" data-category="mllm">
                 <div class="row">
                     <!-- Publication Details -->
                     <div class="custom-col-img">
@@ -750,7 +750,7 @@
             </li>
 
 
-            <li class="publication-item" id="pub-sum" data-category="selected foundation imperfect">
+            <li class="publication-item" id="pub-sum" data-category="selected foundation imperfect" data-selected-order="7">
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
@@ -846,7 +846,7 @@
                     </div>
                 </div>
             </li>
-            <li class="publication-item" id="pub-adele" data-category="selected imperfect">
+            <li class="publication-item" id="pub-adele" data-category="selected imperfect" data-selected-order="8">
                 <div class="row">
                     <!-- Publication Details -->
                     <!-- Image Placeholder -->
@@ -969,7 +969,7 @@
                     <div class="custom-col-text">
                         <p class="paper-venue"><span class="venue-badge">MIDL 2021</span></p>
                         <h3 class="pub-title">Weakly-supervised High-resolution Segmentation of Mammography Images for Breast Cancer Diagnosis</h3>
-                        <p class="byline"><u><b>Kangning Liu</b></u>, Yiqiu Shen, Nan Wu, Jakub Piotr Chdowski, Carlos
+                        <p class="byline"><u><b>Kangning Liu</b></u>, Yiqiu Shen, Nan Wu, Jakub Piotr Chłędowski, Carlos
                             Fernandez-Granda, and Krzysztof J. Geras</p>
                         <p class="pub-tldr"><strong>TL;DR:</strong> Weakly-supervised segmentation improving breast cancer lesion localization by up to 39.6% over prior methods.</p>
                         <p class="paper-links">
@@ -1004,7 +1004,7 @@
                     <div class="custom-col-text">
                         <p class="paper-venue"><span class="venue-badge">WACV 2021</span></p>
                         <h3 class="pub-title">Unsupervised Multimodal Video-to-Video Translation via Self-Supervised Learning</h3>
-                        <p class="byline"><u><b>Kangning Liu*</b></u>, Shuhang Gu*<u>(*Equal contribution)</u>, Andrs Romero, and Radu
+                        <p class="byline"><u><b>Kangning Liu*</b></u>, Shuhang Gu*<u>(*Equal contribution)</u>, Andrés Romero, and Radu
                             Timofte</p>
                         <p class="pub-tldr"><strong>TL;DR:</strong> Unsupervised video translation decoupling style and content for cross-modality conversion with temporal consistency.</p>
                         <p class="paper-links">
@@ -1127,7 +1127,7 @@
     </section>
 
     <section class="col-md-12">
-        <h2 id="photography">Photography</h2>
+        <h2 id="photography">Miscellaneous</h2>
 
         <p class="section-lede">Capturing moments and exploring light with my Sony A7M4.</p>
 
@@ -1309,7 +1309,7 @@
         <a href="#publications">Publications</a>
         <a href="#teaching">Teaching</a>
         <a href="#service">Service</a>
-        <a href="#photography">Photography</a>
+        <a href="#photography">Miscellaneous</a>
     </nav>
     <div class="footer-social">
         <a href="https://scholar.google.com/citations?user=F3F2qAkAAAAJ&hl=en" target="_blank" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
@@ -1341,10 +1341,20 @@
         }
 
         // Keep all papers and abstracts readable if scripting is unavailable.
-        const papers = Array.from(document.querySelectorAll('.publication-item'));
+        const paperList = document.querySelector('.pub-list');
+        const papers = Array.from(paperList.querySelectorAll('.publication-item'));
+        const selectedPapers = papers.filter(paper => paper.hasAttribute('data-selected-order'))
+            .sort((a, b) => a.dataset.selectedOrder - b.dataset.selectedOrder);
         const filters = document.querySelectorAll('.filter-btn');
+        let currentOrder = papers;
 
         function showPapers(category) {
+            // Move the original nodes so reading and keyboard order follow the visible list.
+            const order = category === 'selected' ? selectedPapers : papers;
+            if (order !== currentOrder) {
+                paperList.prepend(...order);
+                currentOrder = order;
+            }
             let visible = 0;
             for (const paper of papers) {
                 paper.hidden = category !== 'all' && !paper.dataset.category.split(/\s+/).includes(category);
@@ -1362,7 +1372,7 @@
             filter.addEventListener('click', () => showPapers(filter.dataset.filter));
         }
         showPapers('selected');
-        document.querySelector('.pub-list').classList.add('filter-ready');
+        paperList.classList.add('filter-ready');
 
         function prepareAnchor(hash) {
             const target = document.getElementById(hash.slice(1));
